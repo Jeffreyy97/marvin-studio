@@ -1,87 +1,334 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zásady ochrany osobních údajů | Marvin Studios</title>
-    <style>
-        :root {
-            --background: #121212;
-            --surface: #1e1e1e;
-            --text: #ffffff;
-            --text-secondary: #b0b0b0;
-            --accent: #bb86fc;
-        }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: var(--background);
-            color: var(--text);
-            margin: 0;
-            padding: 2rem 1rem;
-            line-height: 1.6;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background-color: var(--surface);
-            padding: 2.5rem;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-        }
-        h1 {
-            color: var(--accent);
-            margin-top: 0;
-            font-size: 2rem;
-        }
-        h2 {
-            color: var(--accent);
-            font-size: 1.3rem;
-            margin-top: 2rem;
-        }
-        p, li {
-            color: var(--text-secondary);
-        }
-        ul {
-            padding-left: 20px;
-        }
-        .back-link {
-            display: inline-block;
-            margin-top: 2rem;
-            color: var(--accent);
-            text-decoration: none;
-            font-weight: bold;
-        }
-        .back-link:hover {
-            text-decoration: underline;
-        }
-    </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Privacy Policy — Marvin Studios</title>
+<meta name="description" content="How Marvin Studios handles information in its mobile games and apps." />
+<meta name="theme-color" content="#000000" />
+<meta name="robots" content="index, follow" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: { extend: {
+      fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'sans-serif'] },
+      colors: { panel: '#0a0a0c' }
+    } }
+  }
+</script>
+
+<style>
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background-color: #000;
+    font-feature-settings: "cv02","cv03","cv04","cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .lightfield {
+    background:
+      radial-gradient(60rem 32rem at 50% -10%, rgba(255,255,255,.05), transparent 62%),
+      radial-gradient(40rem 28rem at 90% 30%, rgba(148,163,184,.035), transparent 60%);
+  }
+
+  .panel {
+    background: linear-gradient(180deg, #0a0a0c 0%, #060607 100%);
+    border: 1px solid rgba(255,255,255,.08);
+  }
+
+  .edge-light { position: relative; }
+  .edge-light::before {
+    content: ""; position: absolute; inset: 0 0 auto 0; height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,.22), transparent);
+    pointer-events: none;
+  }
+
+  .rule { height: 1px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.10), transparent); }
+
+  :focus-visible { outline: 1.5px solid rgba(255,255,255,.75); outline-offset: 3px; border-radius: 8px; }
+  ::selection { background: rgba(255,255,255,.18); color: #fff; }
+
+  /* Section body copy */
+  .doc h2 { color: #fff; font-weight: 600; letter-spacing: -0.02em; }
+  .doc p  { color: #a1a1aa; line-height: 1.75; }
+  .doc li { color: #a1a1aa; line-height: 1.75; }
+  .doc a  { color: #fff; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255,255,255,.35); }
+  .doc a:hover { text-decoration-color: #fff; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
+  }
+</style>
 </head>
-<body>
 
-    <div class="container">
-        <h1>Zásady ochrany osobních údajů</h1>
-        <p><em>Poslední aktualizace: 30. června 2026</em></p>
+<body class="bg-black text-zinc-400 font-sans antialiased">
 
-        <p><strong>Marvin Studios</strong> ("já", "my" nebo "studio") provozuje mobilní hry. Tyto zásady ochrany osobních údajů vás informují o tom, jak nakládáme s informacemi a daty v souvislosti s našimi hrami.</p>
+<div class="pointer-events-none fixed inset-0 -z-10 lightfield"></div>
 
-        <h2>1. Shromažďování informací</h2>
-        <p>Naše hry jsou navrženy tak, abyste si je mohli užít bez nutnosti registrace nebo poskytování vašich osobních údajů (jméno, email, telefonní číslo apod.).</p>
-        <p>V závislosti na hře můžeme využívat standardní služby třetích stran (např. Google AdMob pro reklamy nebo Google Play Games Services pro žebříčky a úspěchy), které mohou automaticky shromažďovat anonymní data o používání aplikace (např. statistiky pádů, typ zařízení).</p>
+<!-- ============ HEADER ============ -->
+<header class="fixed inset-x-0 top-0 z-50 border-b border-white/[0.08] bg-black/70 backdrop-blur-xl">
+  <div class="mx-auto max-w-3xl px-5 sm:px-8">
+    <nav class="flex h-16 items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5 -ml-1 rounded-lg px-1 py-1">
+        <span class="grid h-7 w-7 place-items-center rounded-[9px] border border-white/15 bg-white text-[13px] font-bold text-black">M</span>
+        <span class="text-[15px] font-semibold tracking-tight text-white">Marvin Studios</span>
+      </a>
+      <a href="index.html" class="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-white/[0.14] px-4 text-[13.5px] font-medium tracking-tight text-zinc-300 transition hover:border-white/30 hover:bg-white/[0.04] hover:text-white">
+        <i data-lucide="arrow-left" class="h-4 w-4"></i> Back
+      </a>
+    </nav>
+  </div>
+</header>
 
-        <h2>2. Reklamy a analytika</h2>
-        <p>Pokud hra obsahuje reklamy, partneři poskytující reklamní systémy mohou používat soubory cookie nebo identifikátory zařízení k zobrazování relevantních reklam. Tyto společnosti se řídí vlastními zásadami ochrany osobních údajů.</p>
+<main class="px-5 pt-32 pb-24 sm:px-8 sm:pt-40 sm:pb-32">
+  <div class="mx-auto max-w-3xl">
 
-        <h2>3. Bezpečnost dětí</h2>
-        <p>Naše hry jsou tvořeny s ohledem na bezpečnost uživatelů. Vědomě neshromažďujeme osobní údaje dětí mladších 13 let.</p>
+    <!-- ---- Title ---- -->
+    <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-500">Legal</p>
+    <h1 class="mt-3 text-[2.1rem] font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl">Privacy Policy</h1>
+    <p class="mt-5 max-w-xl text-[16px] leading-relaxed text-zinc-400">
+      How Marvin Studios handles information in the games and apps we publish. Plain language, no surprises.
+    </p>
 
-        <h2>4. Změny těchto zásad</h2>
-        <p>Tyto zásady ochrany osobních údajů můžeme občas aktualizovat. Jakékoliv změny budou zveřejněny na této stránce.</p>
-
-        <h2>5. Kontakt</h2>
-        <p>Máte-li jakékoliv dotazy ohledně ochrany soukromí, můžete nás kontaktovat na emailové adrese: <strong>[VÁŠ_EMAIL@domena.com]</strong></p>
-
-        <a href="index.html" class="back-link">&larr; Zpět na hlavní stránku</a>
+    <div class="mt-7 flex flex-wrap items-center gap-2.5">
+      <span class="inline-flex items-center gap-2 rounded-full border border-white/[0.12] bg-white/[0.03] px-3.5 py-1.5 text-[12.5px] tracking-tight text-zinc-400">
+        <i data-lucide="calendar" class="h-3.5 w-3.5"></i> Last updated: 30 June 2026
+      </span>
+      <span class="inline-flex items-center gap-2 rounded-full border border-white/[0.12] bg-white/[0.03] px-3.5 py-1.5 text-[12.5px] tracking-tight text-zinc-400">
+        <i data-lucide="smartphone" class="h-3.5 w-3.5"></i> Applies to all our games &amp; apps
+      </span>
     </div>
 
+    <div class="mt-12 rule"></div>
+
+    <!-- ---- Contents ---- -->
+    <nav aria-label="Contents" class="panel mt-12 rounded-2xl p-6 sm:p-7">
+      <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-500">Contents</p>
+      <ol class="mt-4 space-y-1">
+        <li><a href="#s1" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-400 transition hover:text-white"><span class="w-5 shrink-0 text-zinc-600">01</span> Information we collect</a></li>
+        <li><a href="#s2" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-400 transition hover:text-white"><span class="w-5 shrink-0 text-zinc-600">02</span> Advertising and analytics</a></li>
+        <li><a href="#s3" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-400 transition hover:text-white"><span class="w-5 shrink-0 text-zinc-600">03</span> Data stored on your device</a></li>
+        <li><a href="#s4" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-400 transition hover:text-white"><span class="w-5 shrink-0 text-zinc-600">04</span> Children's safety</a></li>
+        <li><a href="#s5" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-400 transition hover:text-white"><span class="w-5 shrink-0 text-zinc-600">05</span> Your choices</a></li>
+        <li><a href="#s6" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-400 transition hover:text-white"><span class="w-5 shrink-0 text-zinc-600">06</span> Changes to this policy</a></li>
+        <li><a href="#s7" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-400 transition hover:text-white"><span class="w-5 shrink-0 text-zinc-600">07</span> Contact</a></li>
+      </ol>
+    </nav>
+
+    <!-- ---- Body ---- -->
+    <div class="doc mt-14 space-y-14">
+
+      <p class="text-[16px] leading-relaxed text-zinc-300">
+        <span class="font-medium text-white">Marvin Studios</span> ("we", "us" or "the studio") develops and
+        publishes mobile games and applications for Android and iOS. This policy explains what information
+        our products handle, why, and what control you have over it.
+      </p>
+
+      <section id="s1" class="scroll-mt-24">
+        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-500">01</p>
+        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Information we collect</h2>
+        <p class="mt-4">
+          Our games and apps are designed to be enjoyed without registration and without providing personal
+          details such as your name, email address or phone number. We do not ask you to create an account
+          in order to play or to use the core features of our products.
+        </p>
+        <p class="mt-4">
+          Depending on the product, we may rely on standard third-party services — for example
+          <span class="text-zinc-300">Google AdMob</span> for advertising, or
+          <span class="text-zinc-300">Google Play Games Services</span> for leaderboards and achievements.
+          These services may automatically collect anonymous, aggregated technical data about how the
+          application is used, such as:
+        </p>
+        <ul class="mt-4 space-y-2.5 pl-0">
+          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-600"></span> crash and stability reports;</li>
+          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-600"></span> device type, operating system version and language;</li>
+          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-600"></span> general usage statistics, such as session length or level progress.</li>
+        </ul>
+        <p class="mt-4">
+          We use this information only to fix problems and improve the products. We do not attempt to
+          identify individual users from it, and we do not sell it.
+        </p>
+      </section>
+
+      <section id="s2" class="scroll-mt-24">
+        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-500">02</p>
+        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Advertising and analytics</h2>
+        <p class="mt-4">
+          Where a product contains advertising, our advertising partners may use cookies or device
+          identifiers (such as the Android Advertising ID) to serve and measure relevant ads. These
+          companies act under their own privacy policies, which govern how they process that data.
+        </p>
+        <p class="mt-4">
+          You can reset or opt out of personalised advertising at any time in your device settings —
+          on Android under <span class="text-zinc-300">Settings › Privacy › Ads</span>, and on iOS under
+          <span class="text-zinc-300">Settings › Privacy &amp; Security › Tracking</span>.
+        </p>
+      </section>
+
+      <section id="s3" class="scroll-mt-24">
+        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-500">03</p>
+        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Data stored on your device</h2>
+        <p class="mt-4">
+          Several of our apps are deliberately built to keep your content local. Where an app stores
+          content you create — for example expense records and scanned receipts in
+          <span class="text-zinc-300">SpendMap</span>, or tasks and sessions in
+          <span class="text-zinc-300">FocusFlow</span> — that content remains on your device unless the
+          app explicitly offers a sync or export feature that you choose to enable.
+        </p>
+        <p class="mt-4">
+          Deleting the app removes the data it stored locally. Where an export feature is provided, any
+          file you export is yours and is not sent to us.
+        </p>
+      </section>
+
+      <section id="s4" class="scroll-mt-24">
+        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-500">04</p>
+        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Children's safety</h2>
+        <p class="mt-4">
+          Our products are made with user safety in mind. We do not knowingly collect personal
+          information from children under the age of 13. If you believe a child has provided us with
+          personal information, please contact us and we will remove it promptly.
+        </p>
+      </section>
+
+      <section id="s5" class="scroll-mt-24">
+        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-500">05</p>
+        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Your choices</h2>
+        <p class="mt-4">
+          Because we do not hold accounts or personally identifiable records, there is usually nothing
+          tied to you for us to retrieve or delete. You can still:
+        </p>
+        <ul class="mt-4 space-y-2.5 pl-0">
+          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-600"></span> reset or limit your device advertising identifier;</li>
+          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-600"></span> revoke any optional permission an app has requested;</li>
+          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-600"></span> uninstall the app to remove all locally stored data;</li>
+          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-600"></span> write to us with any question about your data.</li>
+        </ul>
+      </section>
+
+      <section id="s6" class="scroll-mt-24">
+        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-500">06</p>
+        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Changes to this policy</h2>
+        <p class="mt-4">
+          We may update this privacy policy from time to time. Any changes will be published on this page
+          along with a revised "last updated" date above. Continued use of our products after a change
+          means you accept the updated policy.
+        </p>
+      </section>
+
+      <section id="s7" class="scroll-mt-24">
+        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-500">07</p>
+        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Contact</h2>
+        <p class="mt-4">
+          If you have any question about privacy, or about anything in this policy, write to us and we
+          will reply within two working days.
+        </p>
+
+        <div class="panel edge-light mt-7 rounded-2xl p-6 sm:p-7">
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-500">Email</p>
+              <p class="mt-1.5 text-[17px] font-medium tracking-tight text-white">hello@marvinstudios.dev</p>
+            </div>
+            <div class="flex flex-wrap gap-2.5">
+              <a href="mailto:hello@marvinstudios.dev" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-white px-5 text-[14px] font-medium tracking-tight text-black transition hover:bg-zinc-200">
+                <i data-lucide="mail" class="h-4 w-4"></i> Write to us
+              </a>
+              <button id="copyEmail" type="button" data-email="hello@marvinstudios.dev"
+                      class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-white/[0.14] px-5 text-[14px] font-medium tracking-tight text-white transition hover:border-white/30 hover:bg-white/[0.04]">
+                <i data-lucide="copy" class="h-4 w-4" id="copyIcon"></i>
+                <span id="copyLabel">Copy</span>
+              </button>
+            </div>
+          </div>
+          <p id="copyStatus" role="status" aria-live="polite" class="mt-3 h-4 text-[12.5px] text-zinc-500"></p>
+        </div>
+      </section>
+
+    </div>
+
+    <div class="mt-16 rule"></div>
+
+    <a href="index.html" class="mt-8 inline-flex min-h-[44px] items-center gap-2 text-[14.5px] font-medium tracking-tight text-zinc-400 transition hover:text-white">
+      <i data-lucide="arrow-left" class="h-4 w-4"></i> Back to home
+    </a>
+  </div>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="border-t border-white/[0.08] px-5 py-10 sm:px-8">
+  <div class="mx-auto flex max-w-3xl flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+    <div class="flex items-center gap-2.5">
+      <span class="grid h-7 w-7 place-items-center rounded-[9px] bg-white text-[13px] font-bold text-black">M</span>
+      <div>
+        <p class="text-[14px] font-semibold tracking-tight text-white">Marvin Studios</p>
+        <p class="text-[12.5px] text-zinc-600">© 2026 Marvin Studios. All rights reserved.</p>
+      </div>
+    </div>
+    <div class="flex flex-wrap items-center gap-x-5 gap-y-3 text-[13.5px]">
+      <!-- [LINK] socials — keep in sync with index.html -->
+      <a href="https://discord.gg/your-invite" aria-label="Discord" rel="noopener" class="grid h-11 w-11 -m-2 place-items-center text-zinc-500 transition hover:text-white"><i data-lucide="message-circle" class="h-[18px] w-[18px]"></i></a>
+      <a href="https://x.com/marvinstudios" aria-label="X" rel="noopener" class="grid h-11 w-11 -m-2 place-items-center text-zinc-500 transition hover:text-white"><i data-lucide="twitter" class="h-[18px] w-[18px]"></i></a>
+      <a href="https://github.com/marvinstudios" aria-label="GitHub" rel="noopener" class="grid h-11 w-11 -m-2 place-items-center text-zinc-500 transition hover:text-white"><i data-lucide="github" class="h-[18px] w-[18px]"></i></a>
+      <a href="https://youtube.com/@marvinstudios" aria-label="YouTube" rel="noopener" class="grid h-11 w-11 -m-2 place-items-center text-zinc-500 transition hover:text-white"><i data-lucide="youtube" class="h-[18px] w-[18px]"></i></a>
+      <span class="hidden h-3.5 w-px bg-white/10 sm:block"></span>
+      <a href="index.html" class="text-zinc-400 transition hover:text-white">Home</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  const renderIcons = () => window.lucide && lucide.createIcons();
+  renderIcons();
+
+  /* ---- Copy email ---- */
+  const copyBtn = document.getElementById('copyEmail');
+  const copyLabel = document.getElementById('copyLabel');
+  const copyIcon = document.getElementById('copyIcon');
+  const copyStatus = document.getElementById('copyStatus');
+  let copyTimer;
+
+  const flashCopied = (ok) => {
+    clearTimeout(copyTimer);
+    copyLabel.textContent = ok ? 'Copied' : 'Press ⌘/Ctrl+C';
+    copyIcon.setAttribute('data-lucide', ok ? 'check' : 'copy');
+    copyStatus.textContent = ok ? 'hello@marvinstudios.dev copied to clipboard' : 'Copy failed — select the address manually.';
+    renderIcons();
+    copyTimer = setTimeout(() => {
+      copyLabel.textContent = 'Copy';
+      copyIcon.setAttribute('data-lucide', 'copy');
+      copyStatus.textContent = '';
+      renderIcons();
+    }, 2400);
+  };
+
+  copyBtn.addEventListener('click', async () => {
+    const email = copyBtn.dataset.email;
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(email);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = email;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      flashCopied(true);
+    } catch {
+      flashCopied(false);
+    }
+  });
+</script>
 </body>
 </html>

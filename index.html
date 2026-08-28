@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Marvin Studios — Mobile Games &amp; Apps</title>
-<meta name="description" content="Marvin Studios builds engaging mobile games and high-performance mobile apps for Android and iOS." />
+<title>FocusFlow — A calm focus timer for iOS &amp; Android</title>
+<meta name="description" content="FocusFlow is a lightning-fast, offline-first focus timer and task board. No accounts, no trackers, no bloat. Free on the App Store and Google Play." />
 <meta name="theme-color" content="#f5f5f7" />
 <link rel="canonical" href="https://jeffreyy97.github.io/marvin-studios/index.html" />
 
@@ -15,22 +15,23 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Marvin Studios" />
 <meta property="og:url" content="https://jeffreyy97.github.io/marvin-studios/index.html" />
-<meta property="og:title" content="Marvin Studios — Mobile Games &amp; Apps" />
-<meta property="og:description" content="Marvin Studios builds engaging mobile games and high-performance mobile apps for Android and iOS." />
+<meta property="og:title" content="FocusFlow — A calm focus timer for iOS &amp; Android" />
+<meta property="og:description" content="Lightning-fast, offline-first focus timer and task board. No accounts, no trackers, no bloat." />
 <meta property="og:locale" content="en_US" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:url" content="https://jeffreyy97.github.io/marvin-studios/index.html" />
-<meta name="twitter:title" content="Marvin Studios — Mobile Games &amp; Apps" />
-<meta name="twitter:description" content="Marvin Studios builds engaging mobile games and high-performance mobile apps for Android and iOS." />
+<meta name="twitter:title" content="FocusFlow — A calm focus timer for iOS &amp; Android" />
+<meta name="twitter:description" content="Lightning-fast, offline-first focus timer and task board. No accounts, no trackers, no bloat." />
 
 <!-- ============================================================
      EDIT ME — every external link on this page lives in one place.
      Search for the marker  [LINK]  to find each one inline.
-       · Store links   : one per project card (Google Play / App Store buttons)
-       · Social links  : #socials list, mirrored once more in the footer
-       · Contact email : hello@marvinstudios.dev (mailto + copy button + privacy.html)
+       · App Store    : hero download button + support card
+       · Google Play  : hero download button + support card
+       · Social links : footer
+       · Contact email: hello@marvinstudios.dev (mailto + copy button + privacy.html)
      ============================================================ -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -45,9 +46,9 @@
         fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'sans-serif'] },
         colors: { canvas: '#f5f5f7', ink: '#1d1d1f' },
         keyframes: {
-          driftSlow: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-10px)' } },
+          driftSlow: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-8px)' } },
         },
-        animation: { driftSlow: 'driftSlow 8s ease-in-out infinite' }
+        animation: { driftSlow: 'driftSlow 9s ease-in-out infinite' }
       }
     }
   }
@@ -59,6 +60,7 @@
     background-color: #f5f5f7;
     font-feature-settings: "cv02","cv03","cv04","cv11";
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
   }
 
   /* Soft daylight wash — pale, desaturated, never saturated */
@@ -90,12 +92,12 @@
   }
   .nav-link:hover::after { width: 100%; }
 
-  /* Segmented control — light track, solid black active pill */
-  .segtrack { background: rgba(228,228,231,.6); }
-  .seg { transition: color .25s ease, background-color .25s ease, box-shadow .25s ease; }
-  .seg[aria-pressed="true"] {
-    background: #18181b; color: #fff;
-    box-shadow: 0 1px 2px rgba(0,0,0,.10), 0 1px 3px rgba(0,0,0,.08);
+  /* Device mockup — deep, soft Apple-style drop shadow */
+  .device {
+    box-shadow:
+      0 1px 2px rgba(0,0,0,.05),
+      0 8px 24px rgba(0,0,0,.07),
+      0 40px 80px -20px rgba(0,0,0,.18);
   }
 
   .reveal { opacity: 0; transform: translateY(18px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.3,1); }
@@ -128,7 +130,7 @@
   </symbol>
 </svg>
 
-<a href="#projects" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-zinc-900 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white">Skip to content</a>
+<a href="#hero" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-zinc-900 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white">Skip to content</a>
 
 <!-- ============ HEADER ============ -->
 <header class="fixed inset-x-0 top-0 z-50 border-b border-black/[0.06] bg-white/80 backdrop-blur-xl">
@@ -136,20 +138,23 @@
     <nav class="flex h-16 items-center justify-between">
 
       <a href="#top" class="flex items-center gap-2.5 -ml-1 rounded-lg px-1 py-1">
-        <span class="grid h-7 w-7 place-items-center rounded-[9px] bg-zinc-900 text-[13px] font-bold text-white">M</span>
-        <span class="text-[15px] font-semibold tracking-tight text-zinc-900">Marvin Studios</span>
+        <span class="grid h-8 w-8 shrink-0 place-items-center rounded-[10px] bg-zinc-900 text-white shadow-[0_1px_2px_rgba(0,0,0,.15)]">
+          <i data-lucide="timer" class="h-[17px] w-[17px]"></i>
+        </span>
+        <span class="flex items-baseline gap-1.5">
+          <span class="text-[15px] font-semibold tracking-tight text-zinc-900">FocusFlow</span>
+          <span class="hidden text-[12.5px] text-zinc-400 sm:inline">by Marvin Studios</span>
+        </span>
       </a>
 
       <ul class="hidden items-center gap-9 text-[14px] text-zinc-600 md:flex">
-        <li><a href="#projects" class="nav-link transition hover:text-zinc-900">Work</a></li>
-        <li><a href="#studio" class="nav-link transition hover:text-zinc-900">Studio</a></li>
-        <li><a href="#stack" class="nav-link transition hover:text-zinc-900">Standards</a></li>
-        <li><a href="#contact" class="nav-link transition hover:text-zinc-900">Contact</a></li>
+        <li><a href="#features" class="nav-link transition hover:text-zinc-900">Features</a></li>
+        <li><a href="#support" class="nav-link transition hover:text-zinc-900">Support</a></li>
       </ul>
 
       <div class="flex items-center gap-2">
-        <a href="#contact" class="hidden rounded-full bg-zinc-900 px-4 py-2 text-[13.5px] font-medium tracking-tight text-white transition-colors hover:bg-black sm:inline-flex">
-          Get in touch
+        <a href="#download" class="hidden rounded-full bg-zinc-900 px-4 py-2 text-[13.5px] font-medium tracking-tight text-white transition-colors hover:bg-black sm:inline-flex">
+          Download App
         </a>
         <button id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"
                 class="grid h-11 w-11 -mr-2 place-items-center rounded-full text-zinc-700 transition hover:bg-black/[0.05] hover:text-zinc-900 md:hidden">
@@ -164,14 +169,13 @@
 <div id="mobileMenu" class="fixed inset-0 z-40 hidden bg-white/95 backdrop-blur-2xl md:hidden">
   <div class="flex h-full flex-col px-5 pt-24 pb-10">
     <ul class="divide-y divide-black/[0.06] border-y border-black/[0.06] text-[19px] font-medium tracking-tight text-zinc-900">
-      <li><a href="#projects" class="mobile-link flex min-h-[56px] items-center justify-between">Work <i data-lucide="arrow-up-right" class="h-4 w-4 text-zinc-400"></i></a></li>
-      <li><a href="#studio" class="mobile-link flex min-h-[56px] items-center justify-between">Studio <i data-lucide="arrow-up-right" class="h-4 w-4 text-zinc-400"></i></a></li>
-      <li><a href="#stack" class="mobile-link flex min-h-[56px] items-center justify-between">Standards <i data-lucide="arrow-up-right" class="h-4 w-4 text-zinc-400"></i></a></li>
-      <li><a href="#contact" class="mobile-link flex min-h-[56px] items-center justify-between">Contact <i data-lucide="arrow-up-right" class="h-4 w-4 text-zinc-400"></i></a></li>
+      <li><a href="#features" class="mobile-link flex min-h-[56px] items-center justify-between">Features <i data-lucide="arrow-up-right" class="h-4 w-4 text-zinc-400"></i></a></li>
+      <li><a href="#support" class="mobile-link flex min-h-[56px] items-center justify-between">Support <i data-lucide="arrow-up-right" class="h-4 w-4 text-zinc-400"></i></a></li>
+      <li><a href="privacy.html" class="mobile-link flex min-h-[56px] items-center justify-between">Privacy <i data-lucide="arrow-up-right" class="h-4 w-4 text-zinc-400"></i></a></li>
     </ul>
 
-    <a href="#contact" class="mobile-link mt-8 flex min-h-[52px] items-center justify-center rounded-full bg-zinc-900 text-[15px] font-medium tracking-tight text-white transition-colors hover:bg-black">
-      Get in touch
+    <a href="#download" class="mobile-link mt-8 flex min-h-[52px] items-center justify-center rounded-full bg-zinc-900 text-[15px] font-medium tracking-tight text-white transition-colors hover:bg-black">
+      Download App
     </a>
 
     <p class="mt-auto pt-10 text-[13px] text-zinc-400">hello@marvinstudios.dev</p>
@@ -181,454 +185,233 @@
 <main id="top">
 
 <!-- ============ HERO ============ -->
-<section class="relative px-5 pt-32 sm:px-8 sm:pt-40 lg:pt-48">
+<section id="hero" class="relative px-5 pt-32 sm:px-8 sm:pt-40 lg:pt-44">
   <div class="mx-auto max-w-6xl">
     <div class="mx-auto max-w-3xl text-center">
 
       <span class="inline-flex items-center gap-2 rounded-full border border-black/[0.07] bg-white px-3.5 py-1.5 text-[12.5px] font-medium tracking-tight text-zinc-600 shadow-[0_1px_2px_rgba(0,0,0,.04)]">
         <span class="h-1.5 w-1.5 rounded-full bg-zinc-900"></span>
-        Mobile games &amp; apps studio
+        Productivity · Now available for iOS &amp; Android
       </span>
 
-      <h1 class="mt-7 text-[2.35rem] font-semibold leading-[1.06] tracking-tight text-zinc-900 sm:text-6xl lg:text-[4.25rem]">
-        Engaging mobile games.<br class="hidden sm:block" />
-        <span class="text-zinc-400">High-performance apps.</span>
+      <h1 class="mt-7 text-[2.4rem] font-semibold leading-[1.06] tracking-tight text-zinc-900 sm:text-6xl lg:text-[4.25rem]">
+        Focus, uninterrupted.<br class="hidden sm:block" />
+        <span class="text-zinc-400">Nothing else.</span>
       </h1>
 
       <p class="mx-auto mt-6 max-w-xl text-[16.5px] leading-relaxed text-zinc-600 sm:text-lg">
-        We're a small studio with two obsessions: gameplay that keeps people coming back,
-        and tools that quietly make their day easier. Same team, same care for clean code,
-        frame-perfect performance and interfaces that feel right in the hand.
+        FocusFlow is a focus timer and task board that opens instantly, works entirely offline,
+        and never asks for an account. One screen, one session, one thing at a time.
       </p>
 
-      <div class="mt-9 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
-        <a href="#projects" class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-zinc-900 px-6 text-[15px] font-medium tracking-tight text-white transition-colors hover:bg-black">
-          View our work
-          <i data-lucide="arrow-right" class="h-4 w-4"></i>
+      <!-- store buttons -->
+      <div id="download" class="mt-9 flex scroll-mt-24 flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
+        <!-- [LINK] App Store -->
+        <a href="https://apps.apple.com/app/id000000002" rel="noopener"
+           class="inline-flex min-h-[54px] items-center justify-center gap-3 rounded-2xl bg-zinc-900 px-6 text-left text-white transition-colors hover:bg-black">
+          <svg class="h-6 w-6 shrink-0" aria-hidden="true"><use href="#ico-apple"/></svg>
+          <span class="leading-tight">
+            <span class="block text-[10.5px] uppercase tracking-[0.14em] text-white/60">Download on the</span>
+            <span class="block text-[16px] font-semibold tracking-tight">App Store</span>
+          </span>
         </a>
-        <a href="#contact" class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border border-zinc-200 bg-white px-6 text-[15px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
-          Start a project
+        <!-- [LINK] Google Play -->
+        <a href="https://play.google.com/store/apps/details?id=dev.marvinstudios.focusflow" rel="noopener"
+           class="inline-flex min-h-[54px] items-center justify-center gap-3 rounded-2xl border border-zinc-200 bg-white px-6 text-left text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
+          <svg class="h-6 w-6 shrink-0" aria-hidden="true"><use href="#ico-gplay"/></svg>
+          <span class="leading-tight">
+            <span class="block text-[10.5px] uppercase tracking-[0.14em] text-zinc-400">Get it on</span>
+            <span class="block text-[16px] font-semibold tracking-tight">Google Play</span>
+          </span>
         </a>
       </div>
 
-      <!-- stats ticker -->
-      <div class="mx-auto mt-14 max-w-2xl">
-        <div class="rule"></div>
-        <dl class="grid grid-cols-3 divide-x divide-black/[0.07] py-7">
-          <div class="px-2">
-            <dt class="text-[1.5rem] font-semibold tracking-tight text-zinc-900 sm:text-3xl">12+</dt>
-            <dd class="mt-1.5 text-[11px] uppercase tracking-[0.16em] text-zinc-400">Titles shipped</dd>
+      <p class="mt-5 text-[13px] text-zinc-400">Free · No account required · 12 MB install</p>
+    </div>
+
+    <!-- ---- Device mockup ---- -->
+    <div class="reveal mx-auto mt-16 max-w-[19rem] sm:mt-20 sm:max-w-[21rem]">
+      <div class="device relative rounded-[2.75rem] border border-black/[0.08] bg-white p-3">
+        <!-- screen -->
+        <div class="relative overflow-hidden rounded-[2.1rem] border border-black/[0.06] bg-zinc-50">
+
+          <!-- status bar -->
+          <div class="flex items-center justify-between px-6 pt-4 text-[10.5px] font-medium text-zinc-500">
+            <span>9:41</span>
+            <div class="flex items-center gap-1.5 text-zinc-400">
+              <i data-lucide="wifi-off" class="h-3 w-3"></i>
+              <i data-lucide="battery-full" class="h-3.5 w-3.5"></i>
+            </div>
           </div>
-          <div class="px-2">
-            <dt class="text-[1.5rem] font-semibold tracking-tight text-zinc-900 sm:text-3xl">300K+</dt>
-            <dd class="mt-1.5 text-[11px] uppercase tracking-[0.16em] text-zinc-400">Downloads</dd>
+
+          <div class="px-6 pb-7 pt-7">
+            <p class="text-[11px] uppercase tracking-[0.18em] text-zinc-400">Session</p>
+            <p class="mt-1 text-[15px] font-semibold tracking-tight text-zinc-900">Deep work</p>
+
+            <!-- timer ring -->
+            <div class="relative mx-auto mt-7 h-40 w-40 animate-driftSlow">
+              <svg viewBox="0 0 100 100" class="h-full w-full -rotate-90">
+                <circle cx="50" cy="50" r="43" fill="none" stroke="rgba(0,0,0,.07)" stroke-width="6"/>
+                <circle cx="50" cy="50" r="43" fill="none" stroke="#1d1d1f" stroke-width="6"
+                        stroke-linecap="round" stroke-dasharray="270.2" stroke-dashoffset="78" />
+              </svg>
+              <div class="absolute inset-0 grid place-items-center">
+                <div class="text-center">
+                  <p class="text-[2rem] font-semibold tabular-nums tracking-tight text-zinc-900">18:42</p>
+                  <p class="mt-0.5 text-[11px] tracking-tight text-zinc-400">remaining</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- controls -->
+            <div class="mt-7 flex items-center justify-center gap-3">
+              <span class="grid h-11 w-11 place-items-center rounded-full border border-zinc-200 bg-white text-zinc-500 shadow-[0_1px_2px_rgba(0,0,0,.04)]">
+                <i data-lucide="rotate-ccw" class="h-4 w-4"></i>
+              </span>
+              <span class="grid h-14 w-14 place-items-center rounded-full bg-zinc-900 text-white shadow-[0_4px_12px_rgba(0,0,0,.18)]">
+                <i data-lucide="pause" class="h-5 w-5"></i>
+              </span>
+              <span class="grid h-11 w-11 place-items-center rounded-full border border-zinc-200 bg-white text-zinc-500 shadow-[0_1px_2px_rgba(0,0,0,.04)]">
+                <i data-lucide="check" class="h-4 w-4"></i>
+              </span>
+            </div>
+
+            <!-- task list -->
+            <div class="mt-8 space-y-2">
+              <div class="flex items-center gap-3 rounded-xl border border-black/[0.06] bg-white px-3.5 py-2.5 shadow-[0_1px_2px_rgba(0,0,0,.03)]">
+                <span class="grid h-4 w-4 shrink-0 place-items-center rounded-full bg-zinc-900 text-white"><i data-lucide="check" class="h-2.5 w-2.5"></i></span>
+                <span class="h-1.5 w-1/2 rounded-full bg-zinc-900/10"></span>
+              </div>
+              <div class="flex items-center gap-3 rounded-xl border border-black/[0.06] bg-white px-3.5 py-2.5 shadow-[0_1px_2px_rgba(0,0,0,.03)]">
+                <span class="h-4 w-4 shrink-0 rounded-full border border-zinc-300"></span>
+                <span class="h-1.5 w-2/3 rounded-full bg-zinc-900/[0.09]"></span>
+              </div>
+              <div class="flex items-center gap-3 rounded-xl border border-black/[0.06] bg-white px-3.5 py-2.5 shadow-[0_1px_2px_rgba(0,0,0,.03)]">
+                <span class="h-4 w-4 shrink-0 rounded-full border border-zinc-300"></span>
+                <span class="h-1.5 w-2/5 rounded-full bg-zinc-900/[0.07]"></span>
+              </div>
+            </div>
           </div>
-          <div class="px-2">
-            <dt class="text-[1.5rem] font-semibold tracking-tight text-zinc-900 sm:text-3xl">4.7★</dt>
-            <dd class="mt-1.5 text-[11px] uppercase tracking-[0.16em] text-zinc-400">Avg. rating</dd>
-          </div>
-        </dl>
-        <div class="rule"></div>
+
+          <!-- home indicator -->
+          <div class="flex justify-center pb-3"><span class="h-1 w-24 rounded-full bg-zinc-900/15"></span></div>
+        </div>
       </div>
+
+      <p class="mt-6 text-center text-[12.5px] text-zinc-400">The whole app. One screen, no menus to learn.</p>
     </div>
   </div>
 </section>
 
-<!-- ============ WORK ============ -->
-<section id="projects" class="scroll-mt-20 px-5 py-24 sm:px-8 sm:py-32">
+<!-- ============ FEATURES (bento) ============ -->
+<section id="features" class="scroll-mt-20 px-5 py-24 sm:px-8 sm:py-32">
   <div class="mx-auto max-w-6xl">
 
-    <div class="reveal flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-      <div class="max-w-xl">
-        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">Our work</p>
-        <h2 class="mt-3 text-[1.9rem] font-semibold leading-tight tracking-tight text-zinc-900 sm:text-4xl">Games &amp; apps we've shipped</h2>
-        <p class="mt-4 text-[15.5px] leading-relaxed text-zinc-600">Every title below is live on the store. Filter by what you came to see.</p>
-      </div>
-
-      <div class="segtrack inline-flex w-full shrink-0 rounded-full p-1 sm:w-auto" role="group" aria-label="Filter projects">
-        <button data-filter="all"  aria-pressed="true"  class="seg min-h-[40px] flex-1 rounded-full px-5 text-[13.5px] font-medium tracking-tight text-zinc-600 hover:text-zinc-900 sm:flex-none">All</button>
-        <button data-filter="game" aria-pressed="false" class="seg min-h-[40px] flex-1 rounded-full px-5 text-[13.5px] font-medium tracking-tight text-zinc-600 hover:text-zinc-900 sm:flex-none">Games</button>
-        <button data-filter="app"  aria-pressed="false" class="seg min-h-[40px] flex-1 rounded-full px-5 text-[13.5px] font-medium tracking-tight text-zinc-600 hover:text-zinc-900 sm:flex-none">Apps</button>
-      </div>
+    <div class="reveal mx-auto max-w-2xl text-center">
+      <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">Features</p>
+      <h2 class="mt-3 text-[1.9rem] font-semibold leading-tight tracking-tight text-zinc-900 sm:text-4xl">Built to get out of your way</h2>
+      <p class="mt-4 text-[15.5px] leading-relaxed text-zinc-600">Four decisions shaped every screen in FocusFlow.</p>
     </div>
 
-    <div id="grid" class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
 
-      <!-- ---- Neon Drift ---- -->
-      <article data-cat="game" class="project reveal panel panel-hover flex flex-col overflow-hidden rounded-2xl">
-        <div class="relative h-40 overflow-hidden border-b border-black/[0.05] bg-gradient-to-b from-zinc-100 to-white">
-          <div class="absolute inset-0 grid place-items-center">
-            <div class="h-14 w-14 rotate-45 rounded-[14px] border border-zinc-300 bg-zinc-200/70 animate-driftSlow"></div>
-          </div>
-          <span class="absolute left-4 top-4 rounded-full border border-black/[0.06] bg-white/80 px-2.5 py-1 text-[11px] tracking-tight text-zinc-600 backdrop-blur-sm">Android · iOS</span>
-        </div>
-
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-start justify-between gap-3">
-            <h3 class="text-[17px] font-semibold tracking-tight text-zinc-900">Neon Drift</h3>
-            <span class="shrink-0 text-[11px] uppercase tracking-[0.14em] text-zinc-400">Game</span>
-          </div>
-
-          <div class="mt-3 flex flex-wrap gap-1.5">
-            <span class="rounded-full border border-zinc-200 bg-white px-2.5 py-0.5 text-[11.5px] text-zinc-600">Arcade</span>
-            <span class="rounded-full border border-zinc-200 bg-white px-2.5 py-0.5 text-[11.5px] text-zinc-600">Indie</span>
-          </div>
-
-          <p class="mt-4 text-[14.5px] leading-relaxed text-zinc-600">One-thumb endless racer with reactive synth tracks and a weekly ghost-run leaderboard.</p>
-
-          <ul class="mt-5 space-y-2.5 text-[13.5px] text-zinc-500">
-            <li class="flex gap-2.5"><i data-lucide="zap" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Locked 120 fps on flagship devices</li>
-            <li class="flex gap-2.5"><i data-lucide="trophy" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Global &amp; friends leaderboards</li>
-            <li class="flex gap-2.5"><i data-lucide="wifi-off" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Plays fully offline</li>
-          </ul>
-
-          <div class="mt-6 flex flex-wrap gap-2 border-t border-black/[0.06] pt-5">
-            <!-- [LINK] store -->
-            <a href="https://play.google.com/store/apps/details?id=dev.marvinstudios.neondrift" class="inline-flex min-h-[40px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
-              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#ico-gplay"/></svg> Google Play
-            </a>
-            <!-- [LINK] store -->
-            <a href="https://apps.apple.com/app/id000000001" class="inline-flex min-h-[40px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
-              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#ico-apple"/></svg> App Store
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- ---- FocusFlow ---- -->
-      <article data-cat="app" class="project reveal panel panel-hover flex flex-col overflow-hidden rounded-2xl">
-        <div class="relative h-40 overflow-hidden border-b border-black/[0.05] bg-gradient-to-b from-zinc-100 to-white">
-          <div class="absolute inset-0 grid place-items-center px-10">
-            <div class="w-full space-y-2.5">
-              <div class="h-2 w-2/3 rounded-full bg-zinc-900/25"></div>
-              <div class="h-2 w-full rounded-full bg-zinc-900/12"></div>
-              <div class="h-2 w-1/2 rounded-full bg-zinc-900/[0.08]"></div>
-            </div>
-          </div>
-          <span class="absolute left-4 top-4 rounded-full border border-black/[0.06] bg-white/80 px-2.5 py-1 text-[11px] tracking-tight text-zinc-600 backdrop-blur-sm">Android</span>
-        </div>
-
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-start justify-between gap-3">
-            <h3 class="text-[17px] font-semibold tracking-tight text-zinc-900">FocusFlow</h3>
-            <span class="shrink-0 text-[11px] uppercase tracking-[0.14em] text-zinc-400">App</span>
-          </div>
-
-          <div class="mt-3 flex flex-wrap gap-1.5">
-            <span class="rounded-full border border-zinc-200 bg-white px-2.5 py-0.5 text-[11.5px] text-zinc-600">Productivity</span>
-            <span class="rounded-full border border-zinc-200 bg-white px-2.5 py-0.5 text-[11.5px] text-zinc-600">Utility</span>
-          </div>
-
-          <p class="mt-4 text-[14.5px] leading-relaxed text-zinc-600">A focus timer and task board that syncs when it can and never blocks you when it can't.</p>
-
-          <ul class="mt-5 space-y-2.5 text-[13.5px] text-zinc-500">
-            <li class="flex gap-2.5"><i data-lucide="cloud-off" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Offline-first sync engine</li>
-            <li class="flex gap-2.5"><i data-lucide="palette" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Material You dynamic theming</li>
-            <li class="flex gap-2.5"><i data-lucide="bell" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Smart session reminders</li>
-          </ul>
-
-          <div class="mt-6 flex flex-wrap gap-2 border-t border-black/[0.06] pt-5">
-            <!-- [LINK] store -->
-            <a href="https://play.google.com/store/apps/details?id=dev.marvinstudios.focusflow" class="inline-flex min-h-[40px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
-              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#ico-gplay"/></svg> Google Play
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- ---- Prism Logic ---- -->
-      <article data-cat="game" class="project reveal panel panel-hover flex flex-col overflow-hidden rounded-2xl">
-        <div class="relative h-40 overflow-hidden border-b border-black/[0.05] bg-gradient-to-b from-zinc-100 to-white">
-          <div class="absolute inset-0 grid grid-cols-3 gap-2.5 p-9">
-            <div class="rounded-md bg-zinc-900/25"></div>
-            <div class="rounded-md bg-zinc-900/[0.07]"></div>
-            <div class="rounded-md bg-zinc-900/15"></div>
-            <div class="rounded-md bg-zinc-900/[0.07]"></div>
-            <div class="rounded-md bg-zinc-900/20"></div>
-            <div class="rounded-md bg-zinc-900/[0.05]"></div>
-          </div>
-          <span class="absolute left-4 top-4 rounded-full border border-black/[0.06] bg-white/80 px-2.5 py-1 text-[11px] tracking-tight text-zinc-600 backdrop-blur-sm">Android · iOS</span>
-        </div>
-
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-start justify-between gap-3">
-            <h3 class="text-[17px] font-semibold tracking-tight text-zinc-900">Prism Logic</h3>
-            <span class="shrink-0 text-[11px] uppercase tracking-[0.14em] text-zinc-400">Game</span>
-          </div>
-
-          <div class="mt-3 flex flex-wrap gap-1.5">
-            <span class="rounded-full border border-zinc-200 bg-white px-2.5 py-0.5 text-[11.5px] text-zinc-600">Puzzle</span>
-            <span class="rounded-full border border-zinc-200 bg-white px-2.5 py-0.5 text-[11.5px] text-zinc-600">Casual</span>
-          </div>
-
-          <p class="mt-4 text-[14.5px] leading-relaxed text-zinc-600">180 hand-built colour-routing puzzles that start gentle and quietly get mean.</p>
-
-          <ul class="mt-5 space-y-2.5 text-[13.5px] text-zinc-500">
-            <li class="flex gap-2.5"><i data-lucide="grid-3x3" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> 180 levels, no timers</li>
-            <li class="flex gap-2.5"><i data-lucide="lightbulb" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Hint system, zero paywalls</li>
-            <li class="flex gap-2.5"><i data-lucide="accessibility" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Colour-blind safe palettes</li>
-          </ul>
-
-          <div class="mt-6 flex flex-wrap gap-2 border-t border-black/[0.06] pt-5">
-            <!-- [LINK] store -->
-            <a href="https://play.google.com/store/apps/details?id=dev.marvinstudios.prismlogic" class="inline-flex min-h-[40px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
-              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#ico-gplay"/></svg> Google Play
-            </a>
-            <!-- [LINK] store -->
-            <a href="https://apps.apple.com/app/id000000002" class="inline-flex min-h-[40px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
-              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#ico-apple"/></svg> App Store
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- ---- SpendMap ---- -->
-      <article data-cat="app" class="project reveal panel panel-hover flex flex-col overflow-hidden rounded-2xl">
-        <div class="relative h-40 overflow-hidden border-b border-black/[0.05] bg-gradient-to-b from-zinc-100 to-white">
-          <div class="absolute inset-0 grid place-items-center">
-            <div class="flex items-end gap-2">
-              <div class="h-7 w-2.5 rounded-t bg-zinc-900/[0.10]"></div>
-              <div class="h-12 w-2.5 rounded-t bg-zinc-900/25"></div>
-              <div class="h-9 w-2.5 rounded-t bg-zinc-900/15"></div>
-              <div class="h-16 w-2.5 rounded-t bg-zinc-900/45"></div>
-              <div class="h-10 w-2.5 rounded-t bg-zinc-900/[0.10]"></div>
-            </div>
-          </div>
-          <span class="absolute left-4 top-4 rounded-full border border-black/[0.06] bg-white/80 px-2.5 py-1 text-[11px] tracking-tight text-zinc-600 backdrop-blur-sm">Android · iOS</span>
-        </div>
-
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-start justify-between gap-3">
-            <h3 class="text-[17px] font-semibold tracking-tight text-zinc-900">SpendMap</h3>
-            <span class="shrink-0 text-[11px] uppercase tracking-[0.14em] text-zinc-400">App</span>
-          </div>
-
-          <div class="mt-3 flex flex-wrap gap-1.5">
-            <span class="rounded-full border border-zinc-200 bg-white px-2.5 py-0.5 text-[11.5px] text-zinc-600">Finance</span>
-            <span class="rounded-full border border-zinc-200 bg-white px-2.5 py-0.5 text-[11.5px] text-zinc-600">Utility</span>
-          </div>
-
-          <p class="mt-4 text-[14.5px] leading-relaxed text-zinc-600">Expense tracking that stays on your device. Scan a receipt, tag it, move on.</p>
-
-          <ul class="mt-5 space-y-2.5 text-[13.5px] text-zinc-500">
-            <li class="flex gap-2.5"><i data-lucide="shield-check" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> On-device storage, no account</li>
-            <li class="flex gap-2.5"><i data-lucide="scan-line" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Receipt scanning with OCR</li>
-            <li class="flex gap-2.5"><i data-lucide="file-down" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> CSV export any time</li>
-          </ul>
-
-          <div class="mt-6 flex flex-wrap gap-2 border-t border-black/[0.06] pt-5">
-            <!-- [LINK] store -->
-            <a href="https://apps.apple.com/app/id000000003" class="inline-flex min-h-[40px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
-              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#ico-apple"/></svg> App Store
-            </a>
-            <!-- [LINK] store -->
-            <a href="https://play.google.com/store/apps/details?id=dev.marvinstudios.spendmap" class="inline-flex min-h-[40px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
-              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#ico-gplay"/></svg> Google Play
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- ---- Orbit Rush ---- -->
-      <article data-cat="game" class="project reveal panel panel-hover flex flex-col overflow-hidden rounded-2xl">
-        <div class="relative h-40 overflow-hidden border-b border-black/[0.05] bg-gradient-to-b from-zinc-100 to-white">
-          <div class="absolute inset-0 grid place-items-center">
-            <div class="relative h-16 w-16">
-              <div class="absolute inset-0 rounded-full border border-zinc-300"></div>
-              <div class="absolute inset-3 rounded-full border border-zinc-300/80"></div>
-              <div class="absolute inset-[1.6rem] rounded-full bg-zinc-900/70"></div>
-            </div>
-          </div>
-          <span class="absolute left-4 top-4 rounded-full border border-black/[0.06] bg-white/80 px-2.5 py-1 text-[11px] tracking-tight text-zinc-600 backdrop-blur-sm">Android</span>
-        </div>
-
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-start justify-between gap-3">
-            <h3 class="text-[17px] font-semibold tracking-tight text-zinc-900">Orbit Rush</h3>
-            <span class="shrink-0 text-[11px] uppercase tracking-[0.14em] text-zinc-400">Game</span>
-          </div>
-
-          <div class="mt-3 flex flex-wrap gap-1.5">
-            <span class="rounded-full border border-zinc-200 bg-white px-2.5 py-0.5 text-[11.5px] text-zinc-600">Arcade</span>
-            <span class="rounded-full border border-zinc-200 bg-white px-2.5 py-0.5 text-[11.5px] text-zinc-600">Hyper-casual</span>
-          </div>
-
-          <p class="mt-4 text-[14.5px] leading-relaxed text-zinc-600">Tap to switch orbits, dodge everything. Runs stay under 90 seconds by design.</p>
-
-          <ul class="mt-5 space-y-2.5 text-[13.5px] text-zinc-500">
-            <li class="flex gap-2.5"><i data-lucide="timer" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> 60-second run loop</li>
-            <li class="flex gap-2.5"><i data-lucide="sparkles" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> 24 unlockable skins</li>
-            <li class="flex gap-2.5"><i data-lucide="smartphone" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Under 30 MB install</li>
-          </ul>
-
-          <div class="mt-6 flex flex-wrap gap-2 border-t border-black/[0.06] pt-5">
-            <!-- [LINK] store -->
-            <a href="https://play.google.com/store/apps/details?id=dev.marvinstudios.orbitrush" class="inline-flex min-h-[40px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
-              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#ico-gplay"/></svg> Google Play
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- ---- ToolKit One ---- -->
-      <article data-cat="app" class="project reveal panel panel-hover flex flex-col overflow-hidden rounded-2xl">
-        <div class="relative h-40 overflow-hidden border-b border-black/[0.05] bg-gradient-to-b from-zinc-100 to-white">
-          <div class="absolute inset-0 grid place-items-center">
-            <i data-lucide="qr-code" class="h-14 w-14 text-zinc-900/25"></i>
-          </div>
-          <span class="absolute left-4 top-4 rounded-full border border-black/[0.06] bg-white/80 px-2.5 py-1 text-[11px] tracking-tight text-zinc-600 backdrop-blur-sm">Android</span>
-        </div>
-
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-start justify-between gap-3">
-            <h3 class="text-[17px] font-semibold tracking-tight text-zinc-900">ToolKit One</h3>
-            <span class="shrink-0 text-[11px] uppercase tracking-[0.14em] text-zinc-400">App</span>
-          </div>
-
-          <div class="mt-3 flex flex-wrap gap-1.5">
-            <span class="rounded-full border border-zinc-200 bg-white px-2.5 py-0.5 text-[11.5px] text-zinc-600">Utility</span>
-            <span class="rounded-full border border-zinc-200 bg-white px-2.5 py-0.5 text-[11.5px] text-zinc-600">Tools</span>
-          </div>
-
-          <p class="mt-4 text-[14.5px] leading-relaxed text-zinc-600">Nine everyday tools — scanner, unit converter, level, ruler — in one small app.</p>
-
-          <ul class="mt-5 space-y-2.5 text-[13.5px] text-zinc-500">
-            <li class="flex gap-2.5"><i data-lucide="package" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Nine tools, no bloat</li>
-            <li class="flex gap-2.5"><i data-lucide="eye-off" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> No ads, no trackers</li>
-            <li class="flex gap-2.5"><i data-lucide="cloud-off" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Works with zero permissions</li>
-          </ul>
-
-          <div class="mt-6 flex flex-wrap gap-2 border-t border-black/[0.06] pt-5">
-            <!-- [LINK] store -->
-            <a href="https://play.google.com/store/apps/details?id=dev.marvinstudios.toolkitone" class="inline-flex min-h-[40px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
-              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#ico-gplay"/></svg> Google Play
-            </a>
-          </div>
-        </div>
-      </article>
-
-    </div>
-
-    <p id="emptyState" class="mt-12 hidden text-center text-[14.5px] text-zinc-500">Nothing in this category yet. Try another filter.</p>
-  </div>
-</section>
-
-<!-- ============ STUDIO ============ -->
-<section id="studio" class="scroll-mt-20 px-5 py-24 sm:px-8 sm:py-32">
-  <div class="mx-auto max-w-6xl">
-
-    <div class="reveal grid gap-12 lg:grid-cols-12 lg:gap-16">
-      <div class="lg:col-span-5">
-        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">The studio</p>
-        <h2 class="mt-3 text-[1.9rem] font-semibold leading-tight tracking-tight text-zinc-900 sm:text-4xl">Two crafts, one standard</h2>
-        <p class="mt-6 text-[16px] leading-relaxed text-zinc-600">
-          Marvin Studios exists to build mobile software worth keeping on your home screen —
-          whether that's a game you open on the train or a tool you rely on every morning.
-          We write clean, testable code, we profile before we ship, and we treat UX as the
-          product rather than a layer on top of it.
+      <!-- large card -->
+      <article class="reveal panel panel-hover flex flex-col rounded-2xl p-7 sm:col-span-2 lg:row-span-2">
+        <span class="grid h-11 w-11 place-items-center rounded-xl border border-black/[0.06] bg-zinc-50">
+          <i data-lucide="zap" class="h-5 w-5 text-zinc-900"></i>
+        </span>
+        <h3 class="mt-6 text-[19px] font-semibold tracking-tight text-zinc-900">Lightning fast</h3>
+        <p class="mt-3 max-w-md text-[15px] leading-relaxed text-zinc-600">
+          Cold start under 200 ms, 120 fps scrolling, and a timer that keeps perfect time with the screen
+          off. Tap the icon and you are already working — no splash screen, no loading spinner, no sync wait.
         </p>
-        <p class="mt-4 text-[15.5px] leading-relaxed text-zinc-500">
-          Games teach us how to make software feel alive. Apps teach us how to make it dependable.
-          Both disciplines feed each other, and everything we release carries both lessons.
-        </p>
-      </div>
 
-      <div class="lg:col-span-7">
-        <div class="grid gap-5 sm:grid-cols-2">
-          <div class="panel panel-hover rounded-2xl p-6">
-            <i data-lucide="gamepad-2" class="h-5 w-5 text-zinc-900"></i>
-            <h3 class="mt-4 text-[15.5px] font-semibold tracking-tight text-zinc-900">Game development</h3>
-            <p class="mt-2 text-[14px] leading-relaxed text-zinc-600">Arcade, casual and puzzle titles from prototype to store launch, with live-ops support after.</p>
+        <div class="mt-7 grid grid-cols-3 gap-3 border-t border-black/[0.06] pt-6 sm:max-w-sm">
+          <div>
+            <p class="text-[1.35rem] font-semibold tracking-tight text-zinc-900">&lt;200<span class="text-[13px] text-zinc-400">ms</span></p>
+            <p class="mt-1 text-[11px] uppercase tracking-[0.14em] text-zinc-400">Cold start</p>
           </div>
-          <div class="panel panel-hover rounded-2xl p-6">
-            <i data-lucide="app-window" class="h-5 w-5 text-zinc-900"></i>
-            <h3 class="mt-4 text-[15.5px] font-semibold tracking-tight text-zinc-900">App development</h3>
-            <p class="mt-2 text-[14px] leading-relaxed text-zinc-600">Productivity tools and utilities built offline-first, with accessible, platform-native UI.</p>
+          <div>
+            <p class="text-[1.35rem] font-semibold tracking-tight text-zinc-900">12<span class="text-[13px] text-zinc-400">MB</span></p>
+            <p class="mt-1 text-[11px] uppercase tracking-[0.14em] text-zinc-400">Install</p>
           </div>
-          <div class="panel panel-hover rounded-2xl p-6">
-            <i data-lucide="pen-tool" class="h-5 w-5 text-zinc-900"></i>
-            <h3 class="mt-4 text-[15.5px] font-semibold tracking-tight text-zinc-900">Product &amp; UX design</h3>
-            <p class="mt-2 text-[14px] leading-relaxed text-zinc-600">Interaction design, prototyping and store assets that match how the product actually feels.</p>
-          </div>
-          <div class="panel panel-hover rounded-2xl p-6">
-            <i data-lucide="gauge" class="h-5 w-5 text-zinc-900"></i>
-            <h3 class="mt-4 text-[15.5px] font-semibold tracking-tight text-zinc-900">Performance work</h3>
-            <p class="mt-2 text-[14px] leading-relaxed text-zinc-600">Frame-time profiling, memory tuning and install-size reduction on existing builds.</p>
+          <div>
+            <p class="text-[1.35rem] font-semibold tracking-tight text-zinc-900">0</p>
+            <p class="mt-1 text-[11px] uppercase tracking-[0.14em] text-zinc-400">Trackers</p>
           </div>
         </div>
-      </div>
-    </div>
+      </article>
 
-    <!-- ---- Standards / stack ---- -->
-    <div id="stack" class="reveal mt-24 scroll-mt-20 sm:mt-32">
-      <div class="max-w-xl">
-        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">Standards</p>
-        <h2 class="mt-3 text-[1.9rem] font-semibold leading-tight tracking-tight text-zinc-900 sm:text-4xl">What we build with</h2>
-        <p class="mt-4 text-[15.5px] leading-relaxed text-zinc-600">Chosen per project, never by habit.</p>
-      </div>
+      <article class="reveal panel panel-hover flex flex-col rounded-2xl p-7">
+        <span class="grid h-11 w-11 place-items-center rounded-xl border border-black/[0.06] bg-zinc-50">
+          <i data-lucide="target" class="h-5 w-5 text-zinc-900"></i>
+        </span>
+        <h3 class="mt-6 text-[19px] font-semibold tracking-tight text-zinc-900">Designed for focus</h3>
+        <p class="mt-3 text-[15px] leading-relaxed text-zinc-600">
+          One task in front of you at a time. No streaks to protect, no badges to chase, no red dots
+          begging you to come back.
+        </p>
+      </article>
 
-      <div class="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-black/[0.06] bg-black/[0.06] shadow-[0_1px_2px_rgba(0,0,0,.03),0_2px_12px_rgba(0,0,0,.04)] sm:grid-cols-3">
-        <div class="bg-white p-6 transition-colors hover:bg-zinc-50">
+      <article class="reveal panel panel-hover flex flex-col rounded-2xl p-7">
+        <span class="grid h-11 w-11 place-items-center rounded-xl border border-black/[0.06] bg-zinc-50">
+          <i data-lucide="shield-check" class="h-5 w-5 text-zinc-900"></i>
+        </span>
+        <h3 class="mt-6 text-[19px] font-semibold tracking-tight text-zinc-900">Offline &amp; private</h3>
+        <p class="mt-3 text-[15px] leading-relaxed text-zinc-600">
+          Every task and session stays on your device. No account, no cloud, no analytics SDK — and it
+          works in airplane mode, because it never needed the network.
+        </p>
+      </article>
+
+      <article class="reveal panel panel-hover flex flex-col rounded-2xl p-7 sm:col-span-2 lg:col-span-1">
+        <span class="grid h-11 w-11 place-items-center rounded-xl border border-black/[0.06] bg-zinc-50">
           <i data-lucide="feather" class="h-5 w-5 text-zinc-900"></i>
-          <p class="mt-4 text-[15px] font-semibold tracking-tight text-zinc-900">Flutter</p>
-          <p class="mt-1 text-[12.5px] text-zinc-500">Cross-platform apps</p>
-        </div>
-        <div class="bg-white p-6 transition-colors hover:bg-zinc-50">
-          <i data-lucide="smartphone" class="h-5 w-5 text-zinc-900"></i>
-          <p class="mt-4 text-[15px] font-semibold tracking-tight text-zinc-900">Kotlin</p>
-          <p class="mt-1 text-[12.5px] text-zinc-500">Native Android</p>
-        </div>
-        <div class="bg-white p-6 transition-colors hover:bg-zinc-50">
-          <i data-lucide="box" class="h-5 w-5 text-zinc-900"></i>
-          <p class="mt-4 text-[15px] font-semibold tracking-tight text-zinc-900">Unity</p>
-          <p class="mt-1 text-[12.5px] text-zinc-500">3D &amp; arcade games</p>
-        </div>
-        <div class="bg-white p-6 transition-colors hover:bg-zinc-50">
-          <i data-lucide="gamepad-2" class="h-5 w-5 text-zinc-900"></i>
-          <p class="mt-4 text-[15px] font-semibold tracking-tight text-zinc-900">Godot</p>
-          <p class="mt-1 text-[12.5px] text-zinc-500">2D &amp; puzzle games</p>
-        </div>
-        <div class="bg-white p-6 transition-colors hover:bg-zinc-50">
-          <i data-lucide="flame" class="h-5 w-5 text-zinc-900"></i>
-          <p class="mt-4 text-[15px] font-semibold tracking-tight text-zinc-900">Firebase</p>
-          <p class="mt-1 text-[12.5px] text-zinc-500">Backend &amp; analytics</p>
-        </div>
-        <div class="bg-white p-6 transition-colors hover:bg-zinc-50">
-          <i data-lucide="figma" class="h-5 w-5 text-zinc-900"></i>
-          <p class="mt-4 text-[15px] font-semibold tracking-tight text-zinc-900">Figma</p>
-          <p class="mt-1 text-[12.5px] text-zinc-500">Design &amp; prototyping</p>
-        </div>
-      </div>
-
-      <div class="panel mt-5 flex items-start gap-3.5 rounded-2xl p-6">
-        <i data-lucide="git-branch" class="mt-0.5 h-[18px] w-[18px] shrink-0 text-zinc-400"></i>
-        <p class="text-[14.5px] leading-relaxed text-zinc-600">
-          Everything ships through automated builds and store releases, with crash reporting
-          wired in from day one so problems reach us before reviews do.
+        </span>
+        <h3 class="mt-6 text-[19px] font-semibold tracking-tight text-zinc-900">Zero bloat</h3>
+        <p class="mt-3 text-[15px] leading-relaxed text-zinc-600">
+          No ads, no subscription, no upsell screen. A single-purpose app that does exactly what the
+          store listing says and nothing more.
         </p>
-      </div>
-    </div>
+      </article>
 
+    </div>
   </div>
 </section>
 
-<!-- ============ CONTACT ============ -->
-<section id="contact" class="scroll-mt-20 px-5 py-24 sm:px-8 sm:py-32">
+<!-- ============ TRUST STRIP ============ -->
+<section class="px-5 sm:px-8">
+  <div class="mx-auto max-w-6xl">
+    <div class="rule"></div>
+    <ul class="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 py-7 text-center text-[12px] uppercase tracking-[0.16em] text-zinc-500">
+      <li class="flex items-center gap-2"><i data-lucide="eye-off" class="h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Zero data tracking</li>
+      <li class="flex items-center gap-2"><i data-lucide="cloud-off" class="h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Offline first</li>
+      <li class="flex items-center gap-2"><i data-lucide="feather" class="h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Ultra lightweight</li>
+      <li class="flex items-center gap-2"><i data-lucide="refresh-cw" class="h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Frequent updates</li>
+    </ul>
+    <div class="rule"></div>
+  </div>
+</section>
+
+<!-- ============ SUPPORT ============ -->
+<section id="support" class="scroll-mt-20 px-5 py-24 sm:px-8 sm:py-32">
   <div class="mx-auto max-w-4xl">
     <div class="reveal panel relative overflow-hidden rounded-3xl px-6 py-14 text-center sm:px-14 sm:py-20">
       <div class="pointer-events-none absolute inset-x-0 -top-40 h-80 bg-[radial-gradient(40rem_20rem_at_50%_100%,rgba(0,0,0,.035),transparent_70%)]"></div>
 
       <div class="relative">
-        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">Contact</p>
-        <h2 class="mt-3 text-[1.85rem] font-semibold leading-tight tracking-tight text-zinc-900 sm:text-4xl">Have a game or app in mind?</h2>
+        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">Support</p>
+        <h2 class="mt-3 text-[1.85rem] font-semibold leading-tight tracking-tight text-zinc-900 sm:text-4xl">A real person answers</h2>
         <p class="mx-auto mt-5 max-w-lg text-[15.5px] leading-relaxed text-zinc-600">
-          Tell us what you're building, what platform it's for, and roughly when you need it live.
-          We reply to every message within two working days.
+          Found a bug, want a feature, or have a question about FocusFlow? Write to us — we reply to
+          every message within two working days.
         </p>
 
         <div class="mx-auto mt-9 flex max-w-md flex-col items-stretch gap-3 sm:flex-row sm:justify-center">
+          <!-- [LINK] contact email -->
           <a href="mailto:hello@marvinstudios.dev" class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-zinc-900 px-6 text-[15px] font-medium tracking-tight text-white transition-colors hover:bg-black">
-            <i data-lucide="mail" class="h-4 w-4"></i> hello@marvinstudios.dev
+            <i data-lucide="mail" class="h-4 w-4 shrink-0"></i>
+            <span class="truncate">hello@marvinstudios.dev</span>
           </a>
           <button id="copyEmail" type="button" data-email="hello@marvinstudios.dev"
                   class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border border-zinc-200 bg-white px-6 text-[15px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
@@ -640,20 +423,17 @@
 
         <div class="mx-auto mt-12 max-w-lg">
           <div class="rule"></div>
-          <p class="mt-7 text-[12px] uppercase tracking-[0.18em] text-zinc-400">Find us elsewhere</p>
-          <div id="socials" class="mt-5 flex flex-wrap justify-center gap-2.5">
-            <!-- [LINK] socials -->
-            <a href="https://discord.gg/your-invite" rel="noopener" class="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13.5px] font-medium tracking-tight text-zinc-700 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50 hover:text-zinc-900">
-              <i data-lucide="message-circle" class="h-4 w-4"></i> Discord
+          <div class="mt-7 flex flex-col items-stretch justify-center gap-3 sm:flex-row">
+            <!-- [LINK] App Store -->
+            <a href="https://apps.apple.com/app/id000000002" rel="noopener" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-zinc-200 bg-white px-5 text-[13.5px] font-medium tracking-tight text-zinc-700 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50 hover:text-zinc-900">
+              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#ico-apple"/></svg> App Store
             </a>
-            <a href="https://x.com/marvinstudios" rel="noopener" class="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13.5px] font-medium tracking-tight text-zinc-700 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50 hover:text-zinc-900">
-              <i data-lucide="twitter" class="h-4 w-4"></i> X
+            <!-- [LINK] Google Play -->
+            <a href="https://play.google.com/store/apps/details?id=dev.marvinstudios.focusflow" rel="noopener" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-zinc-200 bg-white px-5 text-[13.5px] font-medium tracking-tight text-zinc-700 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50 hover:text-zinc-900">
+              <svg class="h-3.5 w-3.5" aria-hidden="true"><use href="#ico-gplay"/></svg> Google Play
             </a>
-            <a href="https://github.com/marvinstudios" rel="noopener" class="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13.5px] font-medium tracking-tight text-zinc-700 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50 hover:text-zinc-900">
-              <i data-lucide="github" class="h-4 w-4"></i> GitHub
-            </a>
-            <a href="https://youtube.com/@marvinstudios" rel="noopener" class="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13.5px] font-medium tracking-tight text-zinc-700 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50 hover:text-zinc-900">
-              <i data-lucide="youtube" class="h-4 w-4"></i> YouTube
+            <a href="privacy.html" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-zinc-200 bg-white px-5 text-[13.5px] font-medium tracking-tight text-zinc-700 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50 hover:text-zinc-900">
+              <i data-lucide="lock" class="h-3.5 w-3.5"></i> Privacy Policy
             </a>
           </div>
         </div>
@@ -668,20 +448,22 @@
 <footer class="border-t border-black/[0.06] px-5 py-10 sm:px-8">
   <div class="mx-auto flex max-w-6xl flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
     <div class="flex items-center gap-2.5">
-      <span class="grid h-7 w-7 place-items-center rounded-[9px] bg-zinc-900 text-[13px] font-bold text-white">M</span>
+      <span class="grid h-8 w-8 shrink-0 place-items-center rounded-[10px] bg-zinc-900 text-white">
+        <i data-lucide="timer" class="h-[17px] w-[17px]"></i>
+      </span>
       <div>
-        <p class="text-[14px] font-semibold tracking-tight text-zinc-900">Marvin Studios</p>
+        <p class="text-[14px] font-semibold tracking-tight text-zinc-900">FocusFlow</p>
         <p class="text-[12.5px] text-zinc-400">© 2026 Marvin Studios. All rights reserved.</p>
       </div>
     </div>
 
     <div class="flex flex-wrap items-center gap-x-5 gap-y-3 text-[13.5px]">
-      <!-- [LINK] socials (mirror of #socials above) -->
-      <a href="https://discord.gg/your-invite" aria-label="Discord" rel="noopener" class="grid h-11 w-11 -m-2 place-items-center text-zinc-400 transition-colors hover:text-zinc-900"><i data-lucide="message-circle" class="h-[18px] w-[18px]"></i></a>
+      <!-- [LINK] socials -->
       <a href="https://x.com/marvinstudios" aria-label="X" rel="noopener" class="grid h-11 w-11 -m-2 place-items-center text-zinc-400 transition-colors hover:text-zinc-900"><i data-lucide="twitter" class="h-[18px] w-[18px]"></i></a>
       <a href="https://github.com/marvinstudios" aria-label="GitHub" rel="noopener" class="grid h-11 w-11 -m-2 place-items-center text-zinc-400 transition-colors hover:text-zinc-900"><i data-lucide="github" class="h-[18px] w-[18px]"></i></a>
-      <a href="https://youtube.com/@marvinstudios" aria-label="YouTube" rel="noopener" class="grid h-11 w-11 -m-2 place-items-center text-zinc-400 transition-colors hover:text-zinc-900"><i data-lucide="youtube" class="h-[18px] w-[18px]"></i></a>
+      <a href="https://discord.gg/your-invite" aria-label="Discord" rel="noopener" class="grid h-11 w-11 -m-2 place-items-center text-zinc-400 transition-colors hover:text-zinc-900"><i data-lucide="message-circle" class="h-[18px] w-[18px]"></i></a>
       <span class="hidden h-3.5 w-px bg-black/10 sm:block"></span>
+      <a href="#support" class="text-zinc-600 transition-colors hover:text-zinc-900">Support</a>
       <a href="privacy.html" class="text-zinc-600 transition-colors hover:text-zinc-900">Privacy Policy</a>
     </div>
   </div>
@@ -708,26 +490,6 @@
   document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => setMenu(false)));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
   window.addEventListener('resize', () => { if (window.innerWidth >= 768) setMenu(false); });
-
-  /* ---- Category filter ---- */
-  const segs = document.querySelectorAll('.seg');
-  const cards = document.querySelectorAll('.project');
-  const emptyState = document.getElementById('emptyState');
-
-  segs.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const filter = btn.dataset.filter;
-      segs.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
-
-      let visible = 0;
-      cards.forEach(card => {
-        const show = filter === 'all' || card.dataset.cat === filter;
-        card.classList.toggle('hidden', !show);
-        if (show) visible++;
-      });
-      emptyState.classList.toggle('hidden', visible !== 0);
-    });
-  });
 
   /* ---- Copy email ---- */
   const copyBtn = document.getElementById('copyEmail');

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Privacy Policy — FocusFlow</title>
-<meta name="description" content="How FocusFlow handles your data: everything stays on your device. No accounts, no trackers, no ads." />
+<title>Privacy Policy — Marvin Studios</title>
+<meta name="description" content="The Marvin Studios privacy policy, covering all mobile apps and games we publish on the Apple App Store and Google Play." />
 <meta name="theme-color" content="#f5f5f7" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://jeffreyy97.github.io/marvin-studios/privacy.html" />
@@ -14,17 +14,17 @@
 
 <!-- Open Graph -->
 <meta property="og:type" content="article" />
-<meta property="og:site_name" content="FocusFlow" />
+<meta property="og:site_name" content="Marvin Studios" />
 <meta property="og:url" content="https://jeffreyy97.github.io/marvin-studios/privacy.html" />
-<meta property="og:title" content="Privacy Policy — FocusFlow" />
-<meta property="og:description" content="Everything stays on your device. No accounts, no trackers, no ads." />
+<meta property="og:title" content="Privacy Policy — Marvin Studios" />
+<meta property="og:description" content="How Marvin Studios handles information across all of its mobile apps and games." />
 <meta property="og:locale" content="en_US" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:url" content="https://jeffreyy97.github.io/marvin-studios/privacy.html" />
-<meta name="twitter:title" content="Privacy Policy — FocusFlow" />
-<meta name="twitter:description" content="Everything stays on your device. No accounts, no trackers, no ads." />
+<meta name="twitter:title" content="Privacy Policy — Marvin Studios" />
+<meta name="twitter:description" content="How Marvin Studios handles information across all of its mobile apps and games." />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,15 +63,27 @@
 
   .rule { height: 1px; background: linear-gradient(90deg, transparent, rgba(0,0,0,.10), transparent); }
 
+  /* Segmented control — light track, solid black active pill */
+  .segtrack { background: rgba(228,228,231,.7); }
+  .seg { transition: color .25s ease, background-color .25s ease, box-shadow .25s ease; }
+  .seg[aria-current="page"] {
+    background: #18181b; color: #fff;
+    box-shadow: 0 1px 2px rgba(0,0,0,.10), 0 1px 3px rgba(0,0,0,.08);
+  }
+
   :focus-visible { outline: 1.5px solid #1d1d1f; outline-offset: 3px; border-radius: 8px; }
   ::selection { background: rgba(29,29,31,.12); color: #1d1d1f; }
 
-  /* Section body copy */
+  /* Document typography */
   .doc h2 { color: #1d1d1f; font-weight: 600; letter-spacing: -0.02em; }
+  .doc h3 { color: #1d1d1f; font-weight: 600; letter-spacing: -0.01em; font-size: 15.5px; }
   .doc p  { color: #52525b; line-height: 1.75; }
   .doc li { color: #52525b; line-height: 1.75; }
+  .doc strong { color: #1d1d1f; font-weight: 600; }
   .doc a  { color: #1d1d1f; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(29,29,31,.35); }
   .doc a:hover { text-decoration-color: #1d1d1f; }
+
+  .callout { background: #fafafa; border: 1px solid rgba(0,0,0,.06); border-radius: 16px; }
 
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
@@ -79,237 +91,550 @@
 </style>
 </head>
 
-<body class="bg-canvas text-zinc-600 font-sans antialiased">
+<body class="bg-canvas font-sans text-zinc-600 antialiased">
 
 <div class="pointer-events-none fixed inset-0 -z-10 lightfield"></div>
 
 <!-- ============ HEADER ============ -->
 <header class="fixed inset-x-0 top-0 z-50 border-b border-black/[0.06] bg-white/80 backdrop-blur-xl">
-  <div class="mx-auto max-w-3xl px-5 sm:px-8">
-    <nav class="flex h-16 items-center justify-between">
-      <a href="index.html" class="flex items-center gap-2.5 -ml-1 rounded-lg px-1 py-1">
-        <span class="grid h-8 w-8 shrink-0 place-items-center rounded-[10px] bg-zinc-900 text-white shadow-[0_1px_2px_rgba(0,0,0,.15)]">
-          <i data-lucide="timer" class="h-[17px] w-[17px]"></i>
-        </span>
-        <span class="flex items-baseline gap-1.5">
-          <span class="text-[15px] font-semibold tracking-tight text-zinc-900">FocusFlow</span>
-          <span class="hidden text-[12.5px] text-zinc-400 sm:inline">by Marvin Studios</span>
-        </span>
+  <div class="mx-auto max-w-4xl px-4 sm:px-8">
+    <nav class="flex h-16 items-center justify-between gap-3">
+
+      <a href="index.html" class="flex shrink-0 items-center gap-2.5 rounded-lg py-1" aria-label="Marvin Studios — home">
+        <span class="grid h-8 w-8 shrink-0 place-items-center rounded-[10px] bg-zinc-900 text-[13px] font-bold text-white shadow-[0_1px_2px_rgba(0,0,0,.15)]">M</span>
+        <span class="hidden text-[15px] font-semibold tracking-tight text-zinc-900 sm:inline">Marvin Studios</span>
       </a>
-      <a href="index.html" class="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-[13.5px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
-        <i data-lucide="arrow-left" class="h-4 w-4"></i> Back
-      </a>
+
+      <!-- Legal document toggle -->
+      <div class="segtrack inline-flex rounded-full p-1" role="group" aria-label="Legal documents">
+        <a href="privacy.html" aria-current="page" class="seg inline-flex min-h-[36px] items-center rounded-full px-3.5 text-[13px] font-medium tracking-tight text-zinc-600 hover:text-zinc-900 sm:px-5">Privacy</a>
+        <a href="terms.html" class="seg inline-flex min-h-[36px] items-center rounded-full px-3.5 text-[13px] font-medium tracking-tight text-zinc-600 hover:text-zinc-900 sm:px-5">Terms</a>
+      </div>
+
+      <div class="flex shrink-0 items-center gap-2">
+        <a href="index.html" class="hidden min-h-[40px] items-center gap-2 rounded-full px-3 text-[13.5px] font-medium tracking-tight text-zinc-600 transition-colors hover:text-zinc-900 md:inline-flex">
+          <i data-lucide="arrow-left" class="h-4 w-4"></i> Home
+        </a>
+        <!-- [LINK] contact email -->
+        <a href="mailto:hello@marvinstudios.dev" class="inline-flex min-h-[40px] items-center gap-2 rounded-full bg-zinc-900 px-3 text-[13.5px] font-medium tracking-tight text-white transition-colors hover:bg-black sm:px-4">
+          <i data-lucide="mail" class="h-4 w-4"></i>
+          <span class="hidden sm:inline">Contact</span>
+        </a>
+      </div>
     </nav>
   </div>
 </header>
 
-<main class="px-5 pt-32 pb-24 sm:px-8 sm:pt-40 sm:pb-32">
-  <div class="mx-auto max-w-3xl">
+<main class="px-4 pb-24 pt-28 sm:px-8 sm:pb-32 sm:pt-36">
+  <div class="mx-auto max-w-4xl">
 
     <!-- ---- Title ---- -->
-    <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">Legal</p>
-    <h1 class="mt-3 text-[2.1rem] font-semibold leading-[1.1] tracking-tight text-zinc-900 sm:text-5xl">Privacy Policy</h1>
-    <p class="mt-5 max-w-xl text-[16px] leading-relaxed text-zinc-600">
-      How the FocusFlow mobile app handles your information. Short version: it stays on your phone.
-    </p>
-
-    <div class="mt-7 flex flex-wrap items-center gap-2.5">
-      <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-3.5 py-1.5 text-[12.5px] tracking-tight text-zinc-600 shadow-[0_1px_2px_rgba(0,0,0,.04)]">
-        <i data-lucide="calendar" class="h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Last updated: 28 August 2026
-      </span>
-      <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-3.5 py-1.5 text-[12.5px] tracking-tight text-zinc-600 shadow-[0_1px_2px_rgba(0,0,0,.04)]">
-        <i data-lucide="smartphone" class="h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Applies to FocusFlow for iOS &amp; Android
-      </span>
-    </div>
-
-    <!-- ---- At a glance ---- -->
-    <div class="panel mt-10 rounded-2xl p-6 sm:p-7">
-      <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">At a glance</p>
-      <ul class="mt-4 grid gap-3 sm:grid-cols-2">
-        <li class="flex items-start gap-3 text-[14.5px] text-zinc-600"><i data-lucide="eye-off" class="mt-0.5 h-4 w-4 shrink-0 text-zinc-400"></i> No analytics, ads or third-party trackers</li>
-        <li class="flex items-start gap-3 text-[14.5px] text-zinc-600"><i data-lucide="user-x" class="mt-0.5 h-4 w-4 shrink-0 text-zinc-400"></i> No account, no sign-in, no email required</li>
-        <li class="flex items-start gap-3 text-[14.5px] text-zinc-600"><i data-lucide="cloud-off" class="mt-0.5 h-4 w-4 shrink-0 text-zinc-400"></i> No servers — the app makes no network calls</li>
-        <li class="flex items-start gap-3 text-[14.5px] text-zinc-600"><i data-lucide="hard-drive" class="mt-0.5 h-4 w-4 shrink-0 text-zinc-400"></i> Your tasks and sessions never leave your device</li>
-      </ul>
-    </div>
-
-    <div class="mt-12 rule"></div>
-
-    <!-- ---- Contents ---- -->
-    <nav aria-label="Contents" class="panel mt-12 rounded-2xl p-6 sm:p-7">
-      <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">Contents</p>
-      <ol class="mt-4 space-y-1">
-        <li><a href="#s1" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">01</span> Information we collect</a></li>
-        <li><a href="#s2" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">02</span> Data stored on your device</a></li>
-        <li><a href="#s3" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">03</span> Permissions the app requests</a></li>
-        <li><a href="#s4" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">04</span> App stores and crash reports</a></li>
-        <li><a href="#s5" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">05</span> Children's safety</a></li>
-        <li><a href="#s6" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">06</span> Your choices</a></li>
-        <li><a href="#s7" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">07</span> Changes to this policy</a></li>
-        <li><a href="#s8" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">08</span> Contact</a></li>
-      </ol>
-    </nav>
-
-    <!-- ---- Body ---- -->
-    <div class="doc mt-14 space-y-14">
-
-      <p class="text-[16px] leading-relaxed text-zinc-700">
-        <span class="font-medium text-zinc-900">FocusFlow</span> is a focus timer and task board published by
-        <span class="font-medium text-zinc-900">Marvin Studios</span> ("we", "us" or "the studio") for iOS and
-        Android. This policy explains what information the app handles, why, and what control you have over it.
-        It covers the FocusFlow app and this website, and nothing else.
+    <div class="px-2 sm:px-0">
+      <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">Legal</p>
+      <h1 class="mt-3 text-[2.1rem] font-semibold leading-[1.1] tracking-tight text-zinc-900 sm:text-5xl">Privacy Policy</h1>
+      <p class="mt-5 max-w-2xl text-[16px] leading-relaxed text-zinc-600">
+        This policy explains how Marvin Studios handles information across every mobile application and game
+        we publish — the ones available today and the ones we release in the future.
       </p>
 
-      <section id="s1" class="scroll-mt-24">
-        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">01</p>
-        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Information we collect</h2>
-        <p class="mt-4">
-          None. FocusFlow does not collect personal information. There is no account to create, so the app
-          never asks for your name, email address or phone number, and it has no way to link the app on your
-          device to you as a person.
-        </p>
-        <p class="mt-4">
-          The app contains no analytics SDK, no advertising SDK and no third-party trackers. It does not use
-          cookies, and it does not read or transmit your advertising identifier. FocusFlow works entirely
-          offline and makes no network requests of its own — you can verify this by using it in airplane mode.
-        </p>
-      </section>
-
-      <section id="s2" class="scroll-mt-24">
-        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">02</p>
-        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Data stored on your device</h2>
-        <p class="mt-4">
-          Everything you create in FocusFlow is stored locally, in the app's private storage area on your
-          device. That includes:
-        </p>
-        <ul class="mt-4 space-y-2.5 pl-0">
-          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> your tasks, task lists and their completion state;</li>
-          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> your focus session history and timer durations;</li>
-          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> your app preferences, such as session length, sound and theme.</li>
-        </ul>
-        <p class="mt-4">
-          This data is never uploaded to us or to anyone else. Deleting the app removes it. If you use the
-          optional export feature, the file it produces is written wherever you choose and is not sent to us.
-          Note that a full device backup made by iCloud or Google may include the app's local data — that
-          backup is handled by Apple or Google under their own terms, not by us.
-        </p>
-      </section>
-
-      <section id="s3" class="scroll-mt-24">
-        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">03</p>
-        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Permissions the app requests</h2>
-        <p class="mt-4">
-          FocusFlow asks for as little as possible. The only permission it requests is
-          <span class="text-zinc-900">notifications</span>, and only when you first start a session, so it can
-          tell you when the timer has finished. Declining it leaves every other feature fully working.
-        </p>
-        <p class="mt-4">
-          The app requests no network, location, contacts, camera, microphone or storage permissions.
-        </p>
-      </section>
-
-      <section id="s4" class="scroll-mt-24">
-        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">04</p>
-        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">App stores and crash reports</h2>
-        <p class="mt-4">
-          You download FocusFlow from the <span class="text-zinc-900">Apple App Store</span> or
-          <span class="text-zinc-900">Google Play</span>. Those platforms collect their own installation and
-          usage statistics under their own privacy policies, and they show us only anonymous, aggregated
-          figures such as install counts, crash rates and ratings. We cannot identify individual users from
-          that data.
-        </p>
-        <p class="mt-4">
-          If your device sends crash diagnostics, it does so through Apple's or Google's own operating-system
-          reporting, which you can turn off in your device settings. We add no crash-reporting service of our
-          own on top of it.
-        </p>
-      </section>
-
-      <section id="s5" class="scroll-mt-24">
-        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">05</p>
-        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Children's safety</h2>
-        <p class="mt-4">
-          FocusFlow is safe for all ages: it contains no advertising, no in-app purchases and no user-generated
-          content or messaging. We do not knowingly collect personal information from children under the age of
-          13 — in fact, we do not collect personal information from anyone. If you believe a child has sent us
-          personal information by email, contact us and we will delete it promptly.
-        </p>
-      </section>
-
-      <section id="s6" class="scroll-mt-24">
-        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">06</p>
-        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Your choices</h2>
-        <p class="mt-4">
-          Because we hold no accounts and no personally identifiable records, there is normally nothing on our
-          side for us to retrieve, correct or delete. You remain in full control of what lives on your device:
-        </p>
-        <ul class="mt-4 space-y-2.5 pl-0">
-          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> clear your task and session history from within the app at any time;</li>
-          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> revoke the notification permission in your device settings;</li>
-          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> uninstall the app to remove all locally stored data;</li>
-          <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> write to us with any question about your data — including anything you sent us by email.</li>
-        </ul>
-      </section>
-
-      <section id="s7" class="scroll-mt-24">
-        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">07</p>
-        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Changes to this policy</h2>
-        <p class="mt-4">
-          We may update this privacy policy from time to time — for example if a future version of FocusFlow
-          adds an optional feature that changes how data is handled. Any change will be published on this page
-          with a revised "last updated" date above, and anything that involves sending data off your device
-          will always be opt-in.
-        </p>
-      </section>
-
-      <section id="s8" class="scroll-mt-24">
-        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">08</p>
-        <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Contact</h2>
-        <p class="mt-4">
-          If you have any question about privacy, or about anything in this policy, write to us and we will
-          reply within two working days.
-        </p>
-
-        <div class="panel mt-7 rounded-2xl p-6 sm:p-7">
-          <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">Email</p>
-              <p class="mt-1.5 break-all text-[17px] font-medium tracking-tight text-zinc-900">hello@marvinstudios.dev</p>
-            </div>
-            <div class="flex flex-wrap gap-2.5">
-              <a href="mailto:hello@marvinstudios.dev" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-zinc-900 px-5 text-[14px] font-medium tracking-tight text-white transition-colors hover:bg-black">
-                <i data-lucide="mail" class="h-4 w-4"></i> Write to us
-              </a>
-              <button id="copyEmail" type="button" data-email="hello@marvinstudios.dev"
-                      class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-zinc-200 bg-white px-5 text-[14px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
-                <i data-lucide="copy" class="h-4 w-4" id="copyIcon"></i>
-                <span id="copyLabel">Copy</span>
-              </button>
-            </div>
-          </div>
-          <p id="copyStatus" role="status" aria-live="polite" class="mt-3 h-4 text-[12.5px] text-zinc-500"></p>
-        </div>
-      </section>
-
+      <div class="mt-7 flex flex-wrap items-center gap-2.5">
+        <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-3.5 py-1.5 text-[12.5px] tracking-tight text-zinc-600 shadow-[0_1px_2px_rgba(0,0,0,.04)]">
+          <i data-lucide="calendar" class="h-3.5 w-3.5 shrink-0 text-zinc-400"></i> Last updated: 28 August 2026
+        </span>
+        <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-3.5 py-1.5 text-[12.5px] tracking-tight text-zinc-600 shadow-[0_1px_2px_rgba(0,0,0,.04)]">
+          <i data-lucide="smartphone" class="h-3.5 w-3.5 shrink-0 text-zinc-400"></i> All Marvin Studios apps &amp; games
+        </span>
+        <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-3.5 py-1.5 text-[12.5px] tracking-tight text-zinc-600 shadow-[0_1px_2px_rgba(0,0,0,.04)]">
+          <i data-lucide="globe" class="h-3.5 w-3.5 shrink-0 text-zinc-400"></i> GDPR · CCPA · COPPA
+        </span>
+      </div>
     </div>
 
-    <div class="mt-16 rule"></div>
+    <!-- ============ DOCUMENT ============ -->
+    <article class="panel mt-10 rounded-2xl px-5 py-9 sm:mt-12 sm:px-12 sm:py-14">
 
-    <a href="index.html" class="mt-8 inline-flex min-h-[44px] items-center gap-2 text-[14.5px] font-medium tracking-tight text-zinc-600 transition-colors hover:text-zinc-900">
-      <i data-lucide="arrow-left" class="h-4 w-4"></i> Back to FocusFlow
-    </a>
+      <!-- ---- Summary callout ---- -->
+      <div class="callout p-5 sm:p-6">
+        <div class="flex items-start gap-3">
+          <i data-lucide="info" class="mt-0.5 h-4 w-4 shrink-0 text-zinc-500"></i>
+          <div>
+            <p class="text-[13px] font-semibold uppercase tracking-[0.14em] text-zinc-500">In short</p>
+            <p class="mt-2 text-[14.5px] leading-relaxed text-zinc-600">
+              We do not sell your personal data and we do not ask you to create an account with us. Our apps
+              use standard platform services — such as Google Play services, Apple Game Center, Firebase and
+              advertising networks — which may collect technical and usage data under their own privacy
+              policies. Content you create in an app normally stays on your device. Payments are handled
+              entirely by Apple and Google; we never see your card details.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---- Contents ---- -->
+      <nav aria-label="Contents" class="mt-10 border-y border-black/[0.06] py-7">
+        <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">Contents</p>
+        <ol class="mt-4 grid gap-x-8 sm:grid-cols-2">
+          <li><a href="#s1"  class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">01</span> Scope of this policy</a></li>
+          <li><a href="#s2"  class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">02</span> Who we are</a></li>
+          <li><a href="#s3"  class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">03</span> Information we collect</a></li>
+          <li><a href="#s4"  class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">04</span> How we use information</a></li>
+          <li><a href="#s5"  class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">05</span> Data stored on your device</a></li>
+          <li><a href="#s6"  class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">06</span> Third-party services</a></li>
+          <li><a href="#s7"  class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">07</span> Advertising &amp; the Advertising ID</a></li>
+          <li><a href="#s8"  class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">08</span> In-app purchases</a></li>
+          <li><a href="#s9"  class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">09</span> Legal bases for processing</a></li>
+          <li><a href="#s10" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">10</span> Retention &amp; security</a></li>
+          <li><a href="#s11" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">11</span> International transfers</a></li>
+          <li><a href="#s12" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">12</span> Children's privacy</a></li>
+          <li><a href="#s13" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">13</span> Your rights (GDPR)</a></li>
+          <li><a href="#s14" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">14</span> Your rights (CCPA/CPRA)</a></li>
+          <li><a href="#s15" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">15</span> Changes to this policy</a></li>
+          <li><a href="#s16" class="flex min-h-[36px] items-center gap-3 text-[14.5px] text-zinc-600 transition-colors hover:text-zinc-900"><span class="w-5 shrink-0 text-zinc-400">16</span> Contact &amp; data inquiries</a></li>
+        </ol>
+      </nav>
+
+      <!-- ---- Body ---- -->
+      <div class="doc mt-12 space-y-14">
+
+        <section id="s1" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">01</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Scope of this policy</h2>
+          <p class="mt-4">
+            This Privacy Policy applies to every mobile application, mobile game, and related service published
+            by Marvin Studios on the <strong>Apple App Store</strong> and <strong>Google Play Store</strong>,
+            together with this website. We refer to them collectively as the <strong>"Services"</strong>.
+          </p>
+          <p class="mt-4">
+            It is written as an umbrella policy: it covers our current titles and applies automatically to any
+            app or game we release in the future, unless that title ships with its own supplementary privacy
+            notice. Where an individual title handles data differently — for example a game that adds online
+            leaderboards — the notice shown inside that app or on its store listing prevails for the point it
+            addresses, and this policy governs everything else.
+          </p>
+          <p class="mt-4">
+            By downloading, installing or using any of the Services, you acknowledge the practices described in
+            this policy. If you do not agree with them, please do not use the Services.
+          </p>
+        </section>
+
+        <section id="s2" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">02</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Who we are</h2>
+          <p class="mt-4">
+            Marvin Studios ("we", "us", "our" or "the studio") is an independent mobile development studio based
+            in the Czech Republic, European Union. For the purposes of the EU General Data Protection Regulation
+            (GDPR), Marvin Studios is the <strong>data controller</strong> for the limited data we receive
+            through the Services.
+          </p>
+          <p class="mt-4">
+            You can reach us at any time at
+            <a href="mailto:hello@marvinstudios.dev">hello@marvinstudios.dev</a>.
+          </p>
+        </section>
+
+        <section id="s3" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">03</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Information we collect</h2>
+          <p class="mt-4">
+            We designed the Services so that you can use them without telling us who you are. We do
+            <strong>not</strong> require you to register an account with Marvin Studios, and we do not ask for
+            your name, postal address, phone number or date of birth.
+          </p>
+
+          <h3 class="mt-8">a. Information you give us voluntarily</h3>
+          <p class="mt-3">
+            If you email us for support, report a bug, or exercise a data right, we receive your email address
+            and whatever you choose to put in your message. We use it only to answer you.
+          </p>
+
+          <h3 class="mt-8">b. Non-personal analytics and usage data</h3>
+          <p class="mt-3">
+            Where a title includes analytics, the analytics provider collects aggregated, non-identifying
+            information about how the app is used, such as:
+          </p>
+          <ul class="mt-4 space-y-2.5 pl-0">
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> sessions started, session length and screens or levels opened;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> feature usage, in-game progression and retention statistics;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> approximate region or country, derived from IP address and not stored by us.</li>
+          </ul>
+
+          <h3 class="mt-8">c. Device and technical information</h3>
+          <p class="mt-3">
+            Platform services report technical characteristics of the device running the app: device model,
+            manufacturer, operating system version, screen resolution, language and locale, network type,
+            app version, and a resettable device or installation identifier.
+          </p>
+
+          <h3 class="mt-8">d. Crash and diagnostic logs</h3>
+          <p class="mt-3">
+            If an app crashes or misbehaves, a crash report may be generated containing the stack trace, the
+            app state at the moment of failure, and the device information listed above. We use these reports
+            solely to find and fix defects.
+          </p>
+
+          <h3 class="mt-8">e. Content stored locally on your device</h3>
+          <p class="mt-3">
+            Saves, settings, progress, tasks, notes and similar content you create in an app are written to
+            that app's private storage on your device. See <a href="#s5">section 05</a>.
+          </p>
+
+          <div class="callout mt-8 p-5 sm:p-6">
+            <div class="flex items-start gap-3">
+              <i data-lucide="shield-off" class="mt-0.5 h-4 w-4 shrink-0 text-zinc-500"></i>
+              <p class="text-[14.5px] leading-relaxed text-zinc-600">
+                <strong>We never collect</strong> your contacts, calendar, photos, precise GPS location,
+                microphone or camera input, health data, or biometric data — unless a specific app feature
+                obviously requires it, in which case your device will ask you for that permission first and you
+                can decline.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="s4" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">04</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">How we use information</h2>
+          <p class="mt-4">We use the limited information described above only to:</p>
+          <ul class="mt-4 space-y-2.5 pl-0">
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> operate the Services and deliver the features you asked for;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> diagnose crashes, fix bugs and improve stability and performance;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> understand in aggregate which features and levels are used, so we can improve them;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> deliver and measure advertising in titles that are ad-supported;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> detect cheating, abuse and fraudulent purchases;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> respond to your support messages; and</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> comply with legal obligations and platform requirements.</li>
+          </ul>
+          <p class="mt-4">
+            <strong>We do not sell your personal information</strong>, and we do not share it with data brokers.
+            We do not attempt to identify individual users from analytics data, and we do not build advertising
+            profiles ourselves.
+          </p>
+        </section>
+
+        <section id="s5" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">05</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Data stored on your device</h2>
+          <p class="mt-4">
+            Content you create inside our apps — game saves and progress, unlocked items, tasks, notes,
+            preferences and settings — is stored locally in the app's private sandbox on your device. It is not
+            transmitted to Marvin Studios, and other apps on your device cannot read it.
+          </p>
+          <p class="mt-4">
+            Uninstalling an app deletes the data it stored locally. Two exceptions are worth knowing about:
+            a full device backup performed by <strong>iCloud</strong> or <strong>Google One / Android
+            Auto Backup</strong> may include that app data, and progress synchronised through
+            <strong>Game Center</strong> or <strong>Google Play Games</strong> is held by Apple or Google under
+            their own policies. In both cases the data is controlled by the platform, not by us, and you manage
+            it in your platform account settings.
+          </p>
+          <p class="mt-4">
+            Where an app offers an export feature, the exported file is written to a location you choose and is
+            never sent to us.
+          </p>
+        </section>
+
+        <section id="s6" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">06</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Third-party services</h2>
+          <p class="mt-4">
+            Our apps and games rely on standard industry services. These providers act as independent
+            controllers or as our processors and handle data under their own privacy policies, which we
+            encourage you to read. Depending on the title, a Service may include:
+          </p>
+
+          <div class="mt-7 space-y-4">
+            <div class="callout p-5">
+              <p class="text-[15px] font-semibold tracking-tight text-zinc-900">Google Play Services &amp; Google Play Games</p>
+              <p class="mt-2 text-[14.5px] leading-relaxed text-zinc-600">
+                Used on Android for core platform functions, achievements, leaderboards and cloud saves in our
+                games. Google may process your Play account identifier and gameplay data.
+                <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>
+              </p>
+            </div>
+
+            <div class="callout p-5">
+              <p class="text-[15px] font-semibold tracking-tight text-zinc-900">Apple Game Center &amp; iCloud</p>
+              <p class="mt-2 text-[14.5px] leading-relaxed text-zinc-600">
+                Used on iOS for achievements, leaderboards and save synchronisation. Apple may process your
+                Game Center nickname, player identifier and scores. We receive only anonymised player
+                identifiers, never your Apple Account credentials.
+                <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>
+              </p>
+            </div>
+
+            <div class="callout p-5">
+              <p class="text-[15px] font-semibold tracking-tight text-zinc-900">Firebase Analytics &amp; Firebase Crashlytics (Google)</p>
+              <p class="mt-2 text-[14.5px] leading-relaxed text-zinc-600">
+                Used for aggregated usage statistics and crash diagnostics. Firebase processes app instance
+                identifiers, device and OS information, event counts and crash stack traces. We use these
+                reports only to fix defects and improve our apps.
+                <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy information</a>
+              </p>
+            </div>
+
+            <div class="callout p-5">
+              <p class="text-[15px] font-semibold tracking-tight text-zinc-900">Google AdMob and other advertising networks</p>
+              <p class="mt-2 text-[14.5px] leading-relaxed text-zinc-600">
+                Used in ad-supported titles to serve banner, interstitial and rewarded ads. Ad networks may
+                process your advertising identifier, coarse location derived from IP, and ad interaction events
+                in order to serve and measure ads and to limit how often you see the same ad. See
+                <a href="#s7">section 07</a> for your controls.
+                <a href="https://support.google.com/admob/answer/6128543" rel="noopener">AdMob &amp; privacy</a>
+              </p>
+            </div>
+
+            <div class="callout p-5">
+              <p class="text-[15px] font-semibold tracking-tight text-zinc-900">App Store &amp; Google Play billing</p>
+              <p class="mt-2 text-[14.5px] leading-relaxed text-zinc-600">
+                Used to process any in-app purchase or subscription. See <a href="#s8">section 08</a>.
+              </p>
+            </div>
+          </div>
+
+          <p class="mt-6">
+            We may add, replace or remove providers as our apps evolve. Any provider we use is chosen for its
+            compliance with the GDPR and applicable platform policies, and the categories of data described in
+            this section will not be exceeded without an update to this policy.
+          </p>
+        </section>
+
+        <section id="s7" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">07</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Advertising &amp; the Advertising ID</h2>
+          <p class="mt-4">
+            Some of our titles are free and supported by advertising. Where that is the case, our ad partners
+            may use your device's resettable advertising identifier — the
+            <strong>Google Advertising ID (GAID)</strong> on Android or the
+            <strong>Identifier for Advertisers (IDFA)</strong> on iOS — together with cookies or similar
+            technologies, to select ads, cap how often they appear, and measure whether they worked.
+          </p>
+          <p class="mt-4">
+            These identifiers are not tied to your name and can be reset or deleted by you at any time. You are
+            always in control:
+          </p>
+          <ul class="mt-4 space-y-2.5 pl-0">
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>iOS:</strong> apps must ask before tracking you. If you decline the App Tracking Transparency prompt, the IDFA is not made available and you will see non-personalised ads. You can review this under <em>Settings › Privacy &amp; Security › Tracking</em>.</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>Android:</strong> you can reset or delete your advertising ID and opt out of personalised ads under <em>Settings › Privacy › Ads</em>.</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>EEA, UK and Switzerland:</strong> where required, our ad-supported titles show a consent dialog on first launch. You may refuse personalised advertising, and you can change your choice later from the app's privacy or settings screen.</li>
+          </ul>
+          <p class="mt-4">
+            Declining personalised advertising does not remove ads and does not restrict any gameplay feature —
+            the ads you see are simply less relevant.
+          </p>
+        </section>
+
+        <section id="s8" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">08</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">In-app purchases</h2>
+          <p class="mt-4">
+            Some titles offer optional in-app purchases or subscriptions. All payments are processed
+            <strong>exclusively</strong> by Apple (App Store) or Google (Google Play) under their own terms and
+            privacy policies.
+          </p>
+          <div class="callout mt-6 p-5 sm:p-6">
+            <div class="flex items-start gap-3">
+              <i data-lucide="credit-card" class="mt-0.5 h-4 w-4 shrink-0 text-zinc-500"></i>
+              <p class="text-[14.5px] leading-relaxed text-zinc-600">
+                <strong>Marvin Studios never receives, sees or stores your payment details.</strong> We do not
+                have access to your card number, bank details, billing address or platform account credentials.
+                We receive only an anonymised confirmation that a purchase succeeded, so the app can unlock what
+                you bought, plus aggregated sales reports from the stores.
+              </p>
+            </div>
+          </div>
+          <p class="mt-6">
+            Refunds and billing disputes are handled by the store you purchased from. Purchase and refund terms
+            are set out in our <a href="terms.html">Terms &amp; Conditions</a>.
+          </p>
+        </section>
+
+        <section id="s9" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">09</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Legal bases for processing</h2>
+          <p class="mt-4">
+            If you are in the European Economic Area, the United Kingdom or Switzerland, we process data on the
+            following legal bases under Article 6 GDPR:
+          </p>
+          <ul class="mt-4 space-y-2.5 pl-0">
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>Performance of a contract</strong> — to deliver the app or game you installed and any purchase you made;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>Legitimate interests</strong> — to keep our apps stable and secure, prevent cheating and fraud, and understand aggregate usage;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>Consent</strong> — for personalised advertising and any optional analytics that require it; you may withdraw consent at any time;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>Legal obligation</strong> — where we must retain or disclose information to comply with the law.</li>
+          </ul>
+        </section>
+
+        <section id="s10" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">10</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Retention &amp; security</h2>
+          <p class="mt-4">
+            We keep information only as long as it serves the purpose it was collected for. Crash and analytics
+            data is retained by our providers under their standard retention windows — typically between 2 and
+            14 months — after which it is deleted or fully anonymised. Support emails are kept for as long as
+            needed to resolve your request and for a reasonable period afterwards for reference.
+          </p>
+          <p class="mt-4">
+            We apply appropriate technical and organisational measures to protect the data we handle, including
+            encrypted transport (HTTPS/TLS), restricted access to provider dashboards, and multi-factor
+            authentication on our developer and store accounts. No method of transmission or storage is
+            completely secure, and we cannot guarantee absolute security.
+          </p>
+        </section>
+
+        <section id="s11" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">11</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">International transfers</h2>
+          <p class="mt-4">
+            Our providers — Apple, Google and our advertising partners — operate globally, so data may be
+            processed on servers outside the European Economic Area, including in the United States. Where that
+            happens, transfers are covered by the safeguards those providers maintain, such as the European
+            Commission's Standard Contractual Clauses or an applicable adequacy decision.
+          </p>
+        </section>
+
+        <section id="s12" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">12</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Children's privacy</h2>
+          <p class="mt-4">
+            We take the protection of younger players seriously and comply with the U.S. Children's Online
+            Privacy Protection Act (COPPA) and Article 8 GDPR.
+          </p>
+          <p class="mt-4">
+            Our Services are not directed to children under the age of 13 (or under the higher age of digital
+            consent that applies in your country — up to 16 in parts of the European Union), and we do not
+            knowingly collect personal information from them. We do not ask any user for personal details, and
+            our apps contain no chat, messaging or user-to-user content sharing.
+          </p>
+          <p class="mt-4">
+            Where a title is rated as suitable for children or takes part in a family programme such as
+            <strong>Google Play's Designed for Families</strong> or the <strong>Apple Kids Category</strong>,
+            we configure it so that any advertising is non-personalised and child-appropriate, no advertising
+            identifier is used for tracking, and no behavioural profile is created.
+          </p>
+          <div class="callout mt-6 p-5 sm:p-6">
+            <div class="flex items-start gap-3">
+              <i data-lucide="user-round" class="mt-0.5 h-4 w-4 shrink-0 text-zinc-500"></i>
+              <p class="text-[14.5px] leading-relaxed text-zinc-600">
+                <strong>Parents and guardians:</strong> if you believe a child has provided us with personal
+                information, write to <a href="mailto:hello@marvinstudios.dev">hello@marvinstudios.dev</a> with
+                the subject line "Child data request". We will verify the request and delete the information
+                promptly, normally within 30 days.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="s13" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">13</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Your rights (GDPR)</h2>
+          <p class="mt-4">
+            If you are in the EEA, the United Kingdom or Switzerland, you have the right to:
+          </p>
+          <ul class="mt-4 space-y-2.5 pl-0">
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>access</strong> the personal data we hold about you;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>rectify</strong> data that is inaccurate or incomplete;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>erase</strong> your data ("right to be forgotten");</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>restrict</strong> or <strong>object to</strong> processing, including profiling for advertising;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>port</strong> your data to another provider in a machine-readable format;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>withdraw consent</strong> at any time, without affecting processing already carried out;</li>
+            <li class="flex gap-3"><span class="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-zinc-400"></span> <strong>lodge a complaint</strong> with your supervisory authority — in the Czech Republic, the Office for Personal Data Protection (Úřad pro ochranu osobních údajů, <a href="https://www.uoou.cz" rel="noopener">uoou.cz</a>).</li>
+          </ul>
+          <p class="mt-4">
+            To exercise a right, email <a href="mailto:hello@marvinstudios.dev">hello@marvinstudios.dev</a>. We
+            respond within one month, free of charge. Because we do not hold accounts, we may need details such
+            as the app name and approximate dates to locate any record — and in many cases there will be nothing
+            held on our side, which we will confirm to you in writing. Data held by Apple, Google or an ad
+            network must be requested from that provider directly; we will point you to the right place.
+          </p>
+        </section>
+
+        <section id="s14" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">14</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Your rights (CCPA/CPRA)</h2>
+          <p class="mt-4">
+            If you are a California resident, you have the right to know what personal information is collected
+            and for what purpose, to request its deletion, to correct inaccurate information, to opt out of the
+            "sale" or "sharing" of personal information, and not to be discriminated against for exercising any
+            of these rights.
+          </p>
+          <p class="mt-4">
+            <strong>Marvin Studios does not sell personal information</strong> as that term is defined by the
+            CCPA/CPRA, and we do not knowingly sell or share the personal information of consumers under 16
+            years of age. Some advertising activity described in <a href="#s7">section 07</a> may qualify as
+            "sharing" for cross-context behavioural advertising; you can opt out at any time using the device
+            controls listed there, or by emailing us. Requests may be submitted to
+            <a href="mailto:hello@marvinstudios.dev">hello@marvinstudios.dev</a> and are answered within 45
+            days.
+          </p>
+        </section>
+
+        <section id="s15" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">15</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Changes to this policy</h2>
+          <p class="mt-4">
+            We may update this policy as our apps evolve, as we adopt or drop a provider, or as the law changes.
+            The revised version is published on this page with a new "last updated" date. If a change materially
+            affects how we handle your data, we will give notice inside the affected app or on its store
+            listing. Continuing to use the Services after a change takes effect means you accept the updated
+            policy.
+          </p>
+        </section>
+
+        <section id="s16" class="scroll-mt-24">
+          <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">16</p>
+          <h2 class="mt-2 text-[1.35rem] sm:text-[1.6rem]">Contact &amp; data inquiries</h2>
+          <p class="mt-4">
+            For any privacy question, data access or deletion request, opt-out, or complaint about how your
+            information is handled, write to us. Please include the name of the app or game concerned and, where
+            relevant, your platform (iOS or Android) so we can help you faster. We reply to every message,
+            normally within two working days and always within one month.
+          </p>
+
+          <div class="callout mt-7 p-6 sm:p-7">
+            <div class="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+              <div class="min-w-0">
+                <p class="text-[12px] uppercase tracking-[0.18em] text-zinc-400">Data inquiries</p>
+                <p class="mt-1.5 break-all text-[17px] font-medium tracking-tight text-zinc-900">hello@marvinstudios.dev</p>
+                <p class="mt-1 text-[13px] text-zinc-500">Marvin Studios · Czech Republic, European Union</p>
+              </div>
+              <div class="flex flex-wrap gap-2.5">
+                <!-- [LINK] contact email -->
+                <a href="mailto:hello@marvinstudios.dev?subject=Privacy%20inquiry" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-zinc-900 px-5 text-[14px] font-medium tracking-tight text-white transition-colors hover:bg-black">
+                  <i data-lucide="mail" class="h-4 w-4"></i> Write to us
+                </a>
+                <button id="copyEmail" type="button" data-email="hello@marvinstudios.dev"
+                        class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-zinc-200 bg-white px-5 text-[14px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
+                  <i data-lucide="copy" class="h-4 w-4" id="copyIcon"></i>
+                  <span id="copyLabel">Copy</span>
+                </button>
+              </div>
+            </div>
+            <p id="copyStatus" role="status" aria-live="polite" class="mt-3 h-4 text-[12.5px] text-zinc-500"></p>
+          </div>
+        </section>
+
+      </div>
+
+      <div class="mt-14 rule"></div>
+
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <a href="index.html" class="inline-flex min-h-[44px] items-center gap-2 text-[14.5px] font-medium tracking-tight text-zinc-600 transition-colors hover:text-zinc-900">
+          <i data-lucide="arrow-left" class="h-4 w-4"></i> Back to home
+        </a>
+        <a href="terms.html" class="inline-flex min-h-[44px] items-center gap-2 text-[14.5px] font-medium tracking-tight text-zinc-600 transition-colors hover:text-zinc-900">
+          Read the Terms &amp; Conditions <i data-lucide="arrow-right" class="h-4 w-4"></i>
+        </a>
+      </div>
+    </article>
   </div>
 </main>
 
 <!-- ============ FOOTER ============ -->
 <footer class="border-t border-black/[0.06] px-5 py-10 sm:px-8">
-  <div class="mx-auto flex max-w-3xl flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+  <div class="mx-auto flex max-w-4xl flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
     <div class="flex items-center gap-2.5">
-      <span class="grid h-8 w-8 shrink-0 place-items-center rounded-[10px] bg-zinc-900 text-white">
-        <i data-lucide="timer" class="h-[17px] w-[17px]"></i>
-      </span>
+      <span class="grid h-8 w-8 shrink-0 place-items-center rounded-[10px] bg-zinc-900 text-[13px] font-bold text-white">M</span>
       <div>
-        <p class="text-[14px] font-semibold tracking-tight text-zinc-900">FocusFlow</p>
+        <p class="text-[14px] font-semibold tracking-tight text-zinc-900">Marvin Studios</p>
         <p class="text-[12.5px] text-zinc-400">© 2026 Marvin Studios. All rights reserved.</p>
       </div>
     </div>
@@ -320,6 +645,8 @@
       <a href="https://discord.gg/your-invite" aria-label="Discord" rel="noopener" class="grid h-11 w-11 -m-2 place-items-center text-zinc-400 transition-colors hover:text-zinc-900"><i data-lucide="message-circle" class="h-[18px] w-[18px]"></i></a>
       <span class="hidden h-3.5 w-px bg-black/10 sm:block"></span>
       <a href="index.html" class="text-zinc-600 transition-colors hover:text-zinc-900">Home</a>
+      <a href="privacy.html" class="font-medium text-zinc-900">Privacy Policy</a>
+      <a href="terms.html" class="text-zinc-600 transition-colors hover:text-zinc-900">Terms &amp; Conditions</a>
     </div>
   </div>
 </footer>

@@ -6,7 +6,7 @@
 <title>FocusFlow — A calm focus timer for iOS &amp; Android</title>
 <meta name="description" content="FocusFlow is a lightning-fast, offline-first focus timer and task board. No accounts, no trackers, no bloat. Free on the App Store and Google Play." />
 <meta name="theme-color" content="#f5f5f7" />
-<link rel="canonical" href="https://jeffreyy97.github.io/marvin-studios/index.html" />
+<link rel="canonical" href="https://marvinstudio.eu/" />
 
 <!-- Favicon: rounded light square with a crisp black "M" (inline SVG, no asset file needed) -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%23f5f5f7'/%3E%3Crect%20x='0.5'%20y='0.5'%20width='31'%20height='31'%20rx='7.5'%20fill='none'%20stroke='%23000'%20stroke-opacity='0.1'/%3E%3Cpath%20d='M9%2023V10l7%209%207-9v13'%20fill='none'%20stroke='%231d1d1f'%20stroke-width='3'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E" />
@@ -14,14 +14,14 @@
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Marvin Studios" />
-<meta property="og:url" content="https://jeffreyy97.github.io/marvin-studios/index.html" />
+<meta property="og:url" content="https://marvinstudio.eu/" />
 <meta property="og:title" content="FocusFlow — A calm focus timer for iOS &amp; Android" />
 <meta property="og:description" content="Lightning-fast, offline-first focus timer and task board. No accounts, no trackers, no bloat." />
 <meta property="og:locale" content="en_US" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:url" content="https://jeffreyy97.github.io/marvin-studios/index.html" />
+<meta name="twitter:url" content="https://marvinstudio.eu/" />
 <meta name="twitter:title" content="FocusFlow — A calm focus timer for iOS &amp; Android" />
 <meta name="twitter:description" content="Lightning-fast, offline-first focus timer and task board. No accounts, no trackers, no bloat." />
 
@@ -31,7 +31,7 @@
        · App Store    : hero download button + support card
        · Google Play  : hero download button + support card
        · Social links : footer
-       · Contact email: hello@marvinstudios.dev (mailto + copy button + privacy.html)
+       · Contact email: vinkler.marek97@gmail.com (mailto + copy button + privacy.html)
      ============================================================ -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -179,7 +179,7 @@
       Download App
     </a>
 
-    <p class="mt-auto pt-10 text-[13px] text-zinc-400">hello@marvinstudios.dev</p>
+    <p class="mt-auto pt-10 text-[13px] text-zinc-400">vinkler.marek97@gmail.com · +420 777 500 838</p>
   </div>
 </div>
 
@@ -410,17 +410,21 @@
 
         <div class="mx-auto mt-9 flex max-w-md flex-col items-stretch gap-3 sm:flex-row sm:justify-center">
           <!-- [LINK] contact email -->
-          <a href="mailto:hello@marvinstudios.dev" class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-zinc-900 px-6 text-[15px] font-medium tracking-tight text-white transition-colors hover:bg-black">
+          <a href="mailto:vinkler.marek97@gmail.com" class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-zinc-900 px-6 text-[15px] font-medium tracking-tight text-white transition-colors hover:bg-black">
             <i data-lucide="mail" class="h-4 w-4 shrink-0"></i>
-            <span class="truncate">hello@marvinstudios.dev</span>
+            <span class="truncate">vinkler.marek97@gmail.com</span>
           </a>
-          <button id="copyEmail" type="button" data-email="hello@marvinstudios.dev"
+          <button id="copyEmail" type="button" data-email="vinkler.marek97@gmail.com"
                   class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border border-zinc-200 bg-white px-6 text-[15px] font-medium tracking-tight text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,.04)] transition-colors hover:bg-zinc-50">
             <i data-lucide="copy" class="h-4 w-4" id="copyIcon"></i>
             <span id="copyLabel">Copy</span>
           </button>
         </div>
         <p id="copyStatus" role="status" aria-live="polite" class="mt-3 h-4 text-[12.5px] text-zinc-500"></p>
+        <p class="mt-2 text-[13px] leading-relaxed text-zinc-500">
+          Marek Vinkler (Marvin Studios) · IČO 29812313 · tř. Masarykova 164, 698 01 Veselí nad Moravou, Czech Republic ·
+          <a href="tel:+420777500838" class="text-zinc-700 underline underline-offset-2 hover:text-zinc-900">+420 777 500 838</a>
+        </p>
 
         <div class="mx-auto mt-12 max-w-lg">
           <div class="rule"></div>
@@ -454,7 +458,8 @@
       </span>
       <div>
         <p class="text-[14px] font-semibold tracking-tight text-zinc-900">FocusFlow</p>
-        <p class="text-[12.5px] text-zinc-400">© 2026 Marvin Studios. All rights reserved.</p>
+        <p class="text-[12.5px] text-zinc-400">© 2026 Marvin Studios · Marek Vinkler · IČO 29812313</p>
+        <p class="text-[12px] text-zinc-400">tř. Masarykova 164, 698 01 Veselí nad Moravou, Czech Republic · <a href="tel:+420777500838" class="hover:text-zinc-700">+420 777 500 838</a></p>
       </div>
     </div>
 
@@ -504,7 +509,7 @@
     clearTimeout(copyTimer);
     copyLabel.textContent = ok ? 'Copied' : 'Press ⌘/Ctrl+C';
     copyIcon.setAttribute('data-lucide', ok ? 'check' : 'copy');
-    copyStatus.textContent = ok ? 'hello@marvinstudios.dev copied to clipboard' : 'Copy failed — select the address manually.';
+    copyStatus.textContent = ok ? 'vinkler.marek97@gmail.com copied to clipboard' : 'Copy failed — select the address manually.';
     renderIcons();
     copyTimer = setTimeout(() => {
       copyLabel.textContent = 'Copy';

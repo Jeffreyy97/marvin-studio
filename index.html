@@ -175,15 +175,9 @@
         </div>
         <div class="sm:col-span-2">
           <dt class="text-[12px] uppercase tracking-[0.16em] text-zinc-400">Contact Email</dt>
-          <dd class="mt-1.5 flex flex-wrap items-center gap-2.5 text-[15px] font-medium text-zinc-900">
+          <dd class="mt-1.5 text-[15px] font-medium text-zinc-900">
             <a href="mailto:vinkler.marek97@gmail.com" class="hover:underline">vinkler.marek97@gmail.com</a>
-            <button id="copyEmail" type="button" data-email="vinkler.marek97@gmail.com"
-                    class="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-1 text-[12px] font-medium text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-zinc-900">
-              <i data-lucide="copy" class="h-3.5 w-3.5" id="copyIcon"></i>
-              <span id="copyLabel">Copy</span>
-            </button>
           </dd>
-          <p id="copyStatus" role="status" aria-live="polite" class="mt-1.5 h-4 text-[12px] text-zinc-500"></p>
         </div>
       </dl>
 
@@ -228,49 +222,6 @@
   document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => setMenu(false)));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
   window.addEventListener('resize', () => { if (window.innerWidth >= 768) setMenu(false); });
-
-  /* ---- Copy email ---- */
-  const copyBtn = document.getElementById('copyEmail');
-  const copyLabel = document.getElementById('copyLabel');
-  const copyIcon = document.getElementById('copyIcon');
-  const copyStatus = document.getElementById('copyStatus');
-  let copyTimer;
-
-  const flashCopied = (ok) => {
-    clearTimeout(copyTimer);
-    copyLabel.textContent = ok ? 'Copied' : 'Press ⌘/Ctrl+C';
-    copyIcon.setAttribute('data-lucide', ok ? 'check' : 'copy');
-    copyStatus.textContent = ok ? 'vinkler.marek97@gmail.com copied to clipboard' : 'Copy failed — select the address manually.';
-    renderIcons();
-    copyTimer = setTimeout(() => {
-      copyLabel.textContent = 'Copy';
-      copyIcon.setAttribute('data-lucide', 'copy');
-      copyStatus.textContent = '';
-      renderIcons();
-    }, 2400);
-  };
-
-  copyBtn.addEventListener('click', async () => {
-    const email = copyBtn.dataset.email;
-    try {
-      if (navigator.clipboard && window.isSecureContext) {
-        await navigator.clipboard.writeText(email);
-      } else {
-        const ta = document.createElement('textarea');
-        ta.value = email;
-        ta.setAttribute('readonly', '');
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
-      }
-      flashCopied(true);
-    } catch {
-      flashCopied(false);
-    }
-  });
 </script>
 </body>
 </html>
